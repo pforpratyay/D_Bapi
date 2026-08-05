@@ -1,0 +1,370 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Menu | D Bapi's Biriyani</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-bright": "#3a3939",
+                      "surface-container-high": "#2a2a2a",
+                      "inverse-on-surface": "#313030",
+                      "on-tertiary-container": "#454543",
+                      "tertiary-fixed": "#e4e2de",
+                      "secondary": "#ffb4a8",
+                      "background": "#131313",
+                      "surface-container-highest": "#353534",
+                      "secondary-fixed": "#ffdad4",
+                      "on-primary-container": "#554300",
+                      "tertiary-fixed-dim": "#c8c6c3",
+                      "outline-variant": "#4d4635",
+                      "on-surface": "#e5e2e1",
+                      "inverse-surface": "#e5e2e1",
+                      "on-secondary": "#690000",
+                      "on-tertiary-fixed": "#1b1c1a",
+                      "on-background": "#e5e2e1",
+                      "outline": "#99907c",
+                      "on-primary-fixed-variant": "#574500",
+                      "on-primary-fixed": "#241a00",
+                      "primary-fixed-dim": "#e9c349",
+                      "primary": "#f2ca50",
+                      "on-primary": "#3c2f00",
+                      "error-container": "#93000a",
+                      "primary-container": "#d4af37",
+                      "tertiary-container": "#b4b3af",
+                      "surface-dim": "#131313",
+                      "on-tertiary": "#30312e",
+                      "on-secondary-fixed": "#410000",
+                      "on-error-container": "#ffdad6",
+                      "surface-variant": "#353534",
+                      "secondary-container": "#8f0f07",
+                      "on-secondary-fixed-variant": "#8f0f07",
+                      "on-surface-variant": "#d0c5af",
+                      "surface-container-lowest": "#0e0e0e",
+                      "surface": "#131313",
+                      "on-tertiary-fixed-variant": "#474744",
+                      "on-error": "#690005",
+                      "tertiary": "#d0cecb",
+                      "surface-container-low": "#1c1b1b",
+                      "surface-container": "#201f1f",
+                      "error": "#ffb4ab",
+                      "inverse-primary": "#735c00",
+                      "secondary-fixed-dim": "#ffb4a8",
+                      "on-secondary-container": "#ff9a8a",
+                      "surface-tint": "#e9c349",
+                      "primary-fixed": "#ffe088"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "unit": "8px",
+                      "margin-page": "5vw",
+                      "section-padding-desktop": "120px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "section-padding-mobile": "64px"
+              },
+              "fontFamily": {
+                      "label-md": [
+                              "Montserrat"
+                      ],
+                      "headline-md": [
+                              "Playfair Display"
+                      ],
+                      "display-lg-mobile": [
+                              "Playfair Display"
+                      ],
+                      "button-text": [
+                              "Montserrat"
+                      ],
+                      "body-lg": [
+                              "Montserrat"
+                      ],
+                      "display-lg": [
+                              "Playfair Display"
+                      ],
+                      "body-md": [
+                              "Montserrat"
+                      ],
+                      "headline-lg": [
+                              "Playfair Display"
+                      ]
+              },
+              "fontSize": {
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "0.1em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-lg-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "button-text": [
+                              "16px",
+                              {
+                                      "lineHeight": "1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "display-lg": [
+                              "64px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(24, 24, 24, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 24px 32px rgba(0, 0, 0, 0.4);
+        }
+        .text-shadow-luxe {
+            text-shadow: 0px 4px 12px rgba(0,0,0,0.8);
+        }
+        .pattern-overlay {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.1) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        /* Custom scrollbar for webkit */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #131313; 
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #4d4635; 
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d4af37; 
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col relative selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Desktop Nav) -->
+<header class="bg-background/70 backdrop-blur-xl font-label-md text-label-md fixed top-0 w-full z-50 flex justify-between items-center px-margin-page py-4 border-b border-primary/20 shadow-2xl hidden md:flex">
+<a class="font-headline-md text-headline-md text-primary tracking-tighter" href="#">D Bapi's Biriyani</a>
+<nav class="flex gap-8">
+<a class="text-on-surface hover:text-primary-fixed-dim duration-300 transition-colors" href="#">Home</a>
+<a class="text-primary border-b-2 border-primary pb-1 transition-all active:scale-95" href="#">Menu</a>
+<a class="text-on-surface hover:text-primary-fixed-dim duration-300 transition-colors" href="#">Outlets</a>
+
+<a class="text-on-surface hover:text-primary-fixed-dim duration-300 transition-colors" href="#">Contact</a>
+</nav>
+
+</header>
+<!-- SideNavBar (Mobile Bottom Nav Mapping - Adapted for Mobile Constraints) -->
+<nav class="md:hidden fixed bottom-0 w-full bg-surface-container-low border-t border-outline-variant z-50 flex justify-around items-center py-3 pb-safe shadow-[0_-8px_32px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors gap-1" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-md text-[10px]">Home</span>
+</a>
+<a class="flex flex-col items-center text-primary gap-1" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">restaurant_menu</span>
+<span class="font-label-md text-[10px] border-b border-primary">Menu</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors gap-1" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="font-label-md text-[10px]">Outlets</span>
+</a>
+<a class="flex flex-col items-center text-on-surface-variant hover:text-primary transition-colors gap-1" href="#">
+<span class="material-symbols-outlined">photo_library</span>
+<span class="font-label-md text-[10px]">Gallery</span>
+</a>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-24 md:pt-32 pb-section-padding-mobile md:pb-section-padding-desktop">
+<!-- Hero Section -->
+<section class="relative w-full min-h-[60vh] flex items-center justify-center px-margin-page mb-section-padding-desktop">
+<div class="absolute inset-0 z-0 opacity-40 pattern-overlay"></div>
+<!-- Decorative blur orbs -->
+<div class="absolute top-1/4 left-1/4 w-64 h-64 bg-primary/10 rounded-full blur-[100px] z-0"></div>
+<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-secondary-container/10 rounded-full blur-[120px] z-0"></div>
+<div class="relative z-10 text-center max-w-4xl mx-auto flex flex-col items-center">
+<span class="font-label-md text-label-md text-primary tracking-[0.2em] uppercase mb-4 block">The Culinary Heritage</span>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface mb-6 text-shadow-luxe">A Symphony of Spices &amp; Royal Traditions</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-center mx-auto mb-10">Experience the authentic flavors of Kolkata. Slow-cooked perfection, aromatic basmati, and the undeniable charm of our signature potato.</p>
+<div class="w-24 h-[1px] bg-gradient-to-r from-transparent via-primary to-transparent"></div>
+</div>
+</section>
+<!-- Signature Biriyani Section (Asymmetric / Split) -->
+<section class="px-margin-page py-16 md:py-24 relative">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 flex flex-col justify-center order-2 md:order-1 relative z-10">
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-surface font-label-md text-xs rounded-full mb-6 w-max">
+<span class="material-symbols-outlined text-sm">star</span> Best Seller
+                    </div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Royal Mutton Biriyani</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">Our magnum opus. Tender chunks of prime mutton marinated in secret spices, layered with long-grain basmati rice, and slow-cooked in a sealed copper handi (dum pukht style). Aromatic, rich, and unforgettable.</p>
+<div class="flex items-end gap-4 mb-8">
+<span class="font-headline-md text-headline-md text-on-surface">₹450</span>
+<span class="font-body-md text-body-md text-on-surface-variant line-through pb-1">₹520</span>
+</div>
+</div>
+<div class="md:col-span-7 order-1 md:order-2 mb-8 md:mb-0 relative group">
+<div class="absolute inset-0 bg-primary/20 blur-[50px] -z-10 group-hover:bg-primary/30 transition-all duration-700"></div>
+<div class="glass-panel p-2 rounded-xl overflow-hidden relative transform group-hover:scale-[1.02] transition-transform duration-500">
+<img alt="Royal Mutton Biriyani" class="w-full h-[500px] object-cover rounded-lg" src="https://lh3.googleusercontent.com/aida/AP1WRLsPWosBDh9Z67lNrEQFk9WvQ2XqFTCl-2fCaOr6oSim6kRoleHvyj480SRdiyr2ktoclpyuiPvbJ7YUWV49APtom9RFcUELYFR6JKzahrtWgu98__zgksZRSFR2ozd_Tkn1DlR_zp8v9EErhYxDx-ZuBW3LnVxGTYEsjeR8c_KLy6_daxfAD7MsQsCZLbBPIIZ_PprA0YUyLPAZq287FyG-OFwmvjEWsDjxENt4Ie-miO4CJ6rIuXy_0K51">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent opacity-60"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Grid (Bento Style) -->
+<section class="px-margin-page py-16 md:py-24 bg-surface-container-low/50">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-2">The Classics</h2>
+<div class="w-16 h-[2px] bg-primary mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 auto-rows-[300px] gap-gutter">
+<!-- Authentic Chicken Biriyani (Spans 8 cols) -->
+<div class="md:col-span-8 rounded-xl overflow-hidden relative group glass-panel">
+<img alt="Authentic Chicken Biriyani" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtAd0491f903pBxAMkP-NdNR3HxnuiIl7xzSfoI6xNXvw0nYx3kHh_xwp4f_H1UJol21Vm6n4dT_e0jIsh4AYmcSu60cx9k0jSeg9uw2JPCdd8pGk6sTvIRO3aoZQ1RpAnEYdwz98PqCbW94L5zXkOkeYrtrJhixg5UkjGRd_nA03i_nyu0vwAWyHyHkpdD_N06wGgUXC3BBz1AezWtlkADrIF_8f71IJeoyQ5usmHNhbFFhnkv_jzmOGZO">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end w-2/3">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Authentic Chicken Biriyani</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-4">The beloved Kolkata classic. Fragrant rice, succulent chicken, and the iconic golden potato.</p>
+<span class="font-label-md text-label-md text-on-surface">₹320</span>
+</div>
+</div>
+<!-- Mutton Chaap (Spans 4 cols) -->
+<div class="md:col-span-4 rounded-xl overflow-hidden relative group glass-panel">
+<img alt="Mutton Chaap" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLteNDXDPpL4_73LR_mldsFu4GwyPFaQUL2bS2hxKFLdso4ReugiPSe3Cjqb81Q-YStu6Cs2HZ6hPCU4--MQewwJDLOD62UHniCa4dp9DGOfL7Y4AZZ-YcozYz03BUY2FYmAnjqaevjkyCW5BqczAxeoQL4tLPi2VcfkaeYBqvXK53rU_dpC3mBq9rFZmyESdFkpxaSv6fs_DA5x5L1qc9S55TlKLf--jsgwVtgR730iN-MMtFaNu3fsq2j8">
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-6 flex flex-col justify-end text-center items-center">
+<h3 class="font-headline-md text-xl text-primary mb-1">Mutton Chaap</h3>
+<span class="font-label-md text-label-md text-on-surface">₹280</span>
+</div>
+</div>
+<!-- Reshmi Kebab (Spans 4 cols) -->
+<div class="md:col-span-4 rounded-xl overflow-hidden relative group glass-panel">
+<img alt="Reshmi Kebab" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLtU0gICMduxMeDN4JqTijaPVWK85J72HUHFLgGWw1kW8je9frJLvZT3hAXjXJw6xkaCn2IYKcUSu-muzHo7dJvDK5u4wpZm2B-WORdTZqFuty10r2ERvtOKAw33mKA0gn5QL4qEd7eCPLJrzrjWMLoirTvs_Izh0ltkD5vkDIj_AEuogZJZmlzICxK92ewcSXp7B3_Ny3ZNoGHxyic5MIq4OtQ1235g3adQyaGJvEQjaYNRM5nYYkCKByY">
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent opacity-90"></div>
+<div class="absolute inset-0 p-6 flex flex-col justify-end text-center items-center">
+<h3 class="font-headline-md text-xl text-primary mb-1">Reshmi Kebab</h3>
+<span class="font-label-md text-label-md text-on-surface">₹220</span>
+</div>
+</div>
+<!-- Chicken Chaap (Spans 8 cols) -->
+<div class="md:col-span-8 rounded-xl overflow-hidden relative group glass-panel">
+<img alt="Chicken Chaap" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLuVu8NTeBABMFJgQTfNg_Wyvd3EuAaAGrDWQM0QuhaG79bqVa1wY004wEqQCRc6TTZ3lExeu2o4b5GJWcAHHVrWs37FP_iC0tEakpPIh7QRKrgh2Ot3CJ6KAr9fHqWsSVXTykVW3OWMubIczGnN4IU-xcI_smDIWx7-vDDy2JWVQKOAHR9I7Z9q0AiOEvMm_9RKhDBo3FKEFmtLF7zF6Hg7w-JI4_3aw373nYM_9kPXrV-_o3nTne8HZ-4">
+<div class="absolute inset-0 bg-gradient-to-l from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 p-8 flex flex-col justify-end items-end text-right ml-auto w-2/3">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Chicken Chaap</h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2 mb-4">Slow-cooked chicken leg in a rich, velvety poppy seed and cashew gravy.</p>
+<span class="font-label-md text-label-md text-on-surface">₹240</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Feast & Dessert (Side by side on desktop) -->
+<section class="px-margin-page py-16 md:py-24 relative">
+<div class="max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Special Feast -->
+<div class="glass-panel p-6 rounded-xl flex flex-col h-full group">
+<div class="relative h-[300px] mb-6 rounded-lg overflow-hidden">
+<img alt="Special Biriyani Feast" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLuwCfXoRzj3iwfqG-84g4D0mkiBalbbsak39HsXgX8DFiT1NlkD9IYi43iGLxli4n11_j9UqKmEsMRJFa3rgeI6puT8yjhW0-pQ-YZuu-0DkLMXtoDHhK4YMWvOfwq-VTVPEp4s_OwMEwpZYm95P4wovglyaQ3ewomjmcYgh_HI9VgDbyASip3_hG27ni16zvzWJ6dwmvBiNLD8FUruBkC7QMeYCjBv4f7-KpIUtl8_bi4LVUC1UpbrZQuV">
+<div class="absolute top-4 left-4 inline-flex items-center gap-1 px-3 py-1 bg-surface-container-high/80 backdrop-blur-md text-primary font-label-md text-xs rounded-full border border-primary/30">
+<span class="material-symbols-outlined text-sm">celebration</span> Feast for 2
+                        </div>
+</div>
+<h3 class="font-headline-md text-2xl text-on-surface mb-3">Special Biriyani Feast</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">The ultimate indulgence. Extra meat, an egg, and a larger portion of our signature fragrant rice. Perfect for sharing, or for the truly hungry.</p>
+<div class="flex justify-between items-center border-t border-outline-variant/50 pt-4">
+<span class="font-label-md text-label-md text-primary">From ₹550</span>
+</div>
+</div>
+<!-- Dessert -->
+<div class="glass-panel p-6 rounded-xl flex flex-col h-full group">
+<div class="relative h-[300px] mb-6 rounded-lg overflow-hidden">
+<img alt="Shahi Firni" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AP1WRLuz8cFjf3vlZbPTulq56u1M0PtyUPCRdptlJguO79Adz55Y3zaEBp0E1yPY2AnUqgxVED3fwbbpb8Luo6fQ_FiYZlWNhHnk9jITqDUoqaHQN--RACFWifJ1QG9d7XtpAfyei9BPxIE66z56O7nxEhyr89NZ5r1lcF-wvqLvNyT_6AEtEhmrpx6RczRIxpLqoGzQSXi0Bom-9vL1PufVsPdM1nu75DGUEc69-OsP8UO89U4N0ToK5-Xm5z8c">
+<div class="absolute top-4 left-4 inline-flex items-center gap-1 px-3 py-1 bg-surface-container-high/80 backdrop-blur-md text-primary font-label-md text-xs rounded-full border border-primary/30">
+<span class="material-symbols-outlined text-sm">local_cafe</span> Sweet Ending
+                        </div>
+</div>
+<h3 class="font-headline-md text-2xl text-on-surface mb-3">Shahi Firni</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 flex-grow">A royal rice pudding infused with saffron, cardamom, and nuts, served chilled in traditional clay matkas.</p>
+<div class="flex justify-between items-center border-t border-outline-variant/50 pt-4">
+<span class="font-label-md text-label-md text-primary">₹90</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest font-body-md text-body-md text-primary w-full border-t border-primary/10 flat flex flex-col md:flex-row justify-between items-center px-margin-page py-section-padding-mobile md:py-12 z-10 relative mt-auto pb-24 md:pb-12">
+<div class="font-headline-md text-headline-md text-primary mb-6 md:mb-0">D Bapi's Biriyani</div>
+<div class="flex flex-col md:flex-row gap-4 md:gap-8 text-center items-center mb-6 md:mb-0">
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Sustainability</a>
+</div>
+<div class="text-on-surface-variant text-sm text-center md:text-right">
+            © 2024 D Bapi's Biriyani. All Rights Reserved. Crafted for Royalty.
+        </div>
+</footer>
+
+
+
+
+</body></html>

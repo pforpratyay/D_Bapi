@@ -1,0 +1,447 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>D Bapi's Biriyani Shop - Authentic Bengali Biryani</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(17, 17, 17, 0.6);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+        
+        /* Hide scrollbar for tabs */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-dim": "#131313",
+                        "on-primary-fixed-variant": "#574500",
+                        "primary-container": "#d4af37",
+                        "on-secondary-fixed-variant": "#8f0f07",
+                        "on-tertiary": "#30312e",
+                        "surface-bright": "#3a3939",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-secondary": "#690000",
+                        "on-tertiary-fixed": "#1b1c1a",
+                        "background": "#131313",
+                        "on-secondary-container": "#ff9a8a",
+                        "surface-container-low": "#1c1b1b",
+                        "on-tertiary-container": "#454543",
+                        "surface-container-highest": "#353534",
+                        "on-primary-fixed": "#241a00",
+                        "inverse-on-surface": "#313030",
+                        "on-surface-variant": "#d0c5af",
+                        "on-secondary-fixed": "#410000",
+                        "on-surface": "#e5e2e1",
+                        "on-primary": "#3c2f00",
+                        "primary": "#f2ca50",
+                        "inverse-primary": "#735c00",
+                        "tertiary-fixed": "#e4e2de",
+                        "surface-container": "#201f1f",
+                        "surface-container-high": "#2a2a2a",
+                        "tertiary-container": "#b4b3af",
+                        "secondary-container": "#8f0f07",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "error-container": "#93000a",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-fixed-dim": "#ffb4a8",
+                        "surface": "#131313",
+                        "secondary-fixed": "#ffdad4",
+                        "secondary": "#ffb4a8",
+                        "surface-variant": "#353534",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "on-background": "#e5e2e1",
+                        "tertiary": "#d0cecb",
+                        "outline": "#99907c",
+                        "on-primary-container": "#554300",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "inverse-surface": "#e5e2e1",
+                        "primary-fixed": "#ffe088",
+                        "on-error": "#690005",
+                        "surface-tint": "#e9c349",
+                        "outline-variant": "#4d4635"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "gutter": "24px",
+                        "section-padding-desktop": "120px",
+                        "margin-page": "5vw",
+                        "section-padding-mobile": "64px",
+                        "container-max": "1280px",
+                        "unit": "8px"
+                    },
+                    fontFamily: {
+                        "label-md": ["Montserrat"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "body-lg": ["Montserrat"],
+                        "headline-md": ["Playfair Display"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Montserrat"],
+                        "button-text": ["Montserrat"]
+                    },
+                    fontSize: {
+                        "label-md": ["14px", { lineHeight: "1.2", letterSpacing: "0.1em", fontWeight: "600" }],
+                        "headline-lg": ["48px", { lineHeight: "1.2", fontWeight: "600" }],
+                        "display-lg": ["64px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }],
+                        "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "headline-md": ["32px", { lineHeight: "1.3", fontWeight: "600" }],
+                        "display-lg-mobile": ["40px", { lineHeight: "1.2", fontWeight: "700" }],
+                        "body-md": ["16px", { lineHeight: "1.6", fontWeight: "400" }],
+                        "button-text": ["16px", { lineHeight: "1", fontWeight: "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation -->
+<nav class="fixed w-full top-0 z-50 bg-surface-dim/70 backdrop-blur-lg border-b border-outline-variant/30 shadow-md transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center w-full px-gutter py-4 max-w-container-max mx-auto">
+<a class="font-headline-md text-headline-md text-primary font-bold uppercase tracking-widest hover:text-primary-container transition-colors" href="#">
+                D Bapi's Biriyani
+            </a>
+<ul class="hidden md:flex space-x-8 items-center font-label-md text-label-md">
+<li class=""><a class="text-primary border-b-2 border-primary pb-1 hover:bg-primary-container/20 transition-colors" href="#">Home</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary hover:bg-primary-container/20 transition-colors px-2 py-1 rounded" href="#menu">Menu</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary hover:bg-primary-container/20 transition-colors px-2 py-1 rounded" href="#outlets">Outlets</a></li>
+<li class=""></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary hover:bg-primary-container/20 transition-colors px-2 py-1 rounded" href="#contact">Contact</a></li>
+</ul>
+<div class="flex items-center gap-4">
+
+<button class="md:hidden text-primary p-2 hover:bg-surface-variant rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-surface-dim/80 via-surface-dim/50 to-background z-10"></div>
+<div class="w-full h-full bg-cover bg-center bg-no-repeat transform scale-105 motion-safe:animate-[pulse_15s_ease-in-out_infinite_alternate]" data-alt="Close up shot of steaming hot, aromatic authentic Bengali biryani in a traditional handi, rich warm lighting, high-end food photography style, dark background emphasizing the golden hues of the rice and meat." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDHWnt2hoLdynvh16OCuTe80M7YihFbFwhjyoH-i5tDOiK8vmE3-GRS-XJnDz6zeKisOvjwJu-6iH5O2kGm3w5Ku3Dvrr4yJmBUYsPc6v-XxqJtOmtz4F84W4LRpgE1wvpNTKUvDwmNfkq_S4JkBWio64gyHBp4HuPu4Kha-EvHSNzNcIgMbNHVSwukkWZv-ECUYssgpTsEu2DgD_p4m3qr_IEgSBrqXra1vcvOtfv1kmsRem6HXAUSDA&quot;);"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max px-gutter mx-auto flex flex-col items-center text-center">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel mb-8 fade-in-up">
+<span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+<span class="font-label-md text-on-surface text-sm">4.9/5 from 10k+ reviews</span>
+<div class="w-1 h-1 rounded-full bg-outline mx-2"></div>
+<span class="material-symbols-outlined text-primary text-sm">restaurant</span>
+<span class="font-label-md text-on-surface text-sm">Dine-in Experience</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-6 fade-in-up delay-100 max-w-4xl">
+                The Royal Taste of Authentic Bengali <span class="text-primary">Biryani</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl fade-in-up delay-200">
+                Experience the heritage of slow-cooked perfection. A symphony of aromatic spices, tender meat, and fragrant rice, crafted for the discerning palate.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 fade-in-up delay-300 w-full sm:w-auto">
+<button class="bg-primary-container text-on-primary-container font-button-text text-button-text px-8 py-4 rounded-full hover:bg-primary transition-all duration-300 transform hover:-translate-y-1 shadow-xl shadow-primary-container/20 flex items-center justify-center gap-2">
+                    Explore Menu <span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<button class="border-2 border-outline-variant text-primary font-button-text text-button-text px-8 py-4 rounded-full hover:border-primary hover:bg-primary/10 transition-all duration-300 flex items-center justify-center">
+                    Our Story
+                </button>
+</div>
+</div>
+</header>
+<!-- Brand Story -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-background relative">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="relative group h-[500px] md:h-[600px] rounded-2xl overflow-hidden shadow-2xl">
+<div class="absolute inset-0 bg-primary/20 mix-blend-overlay z-10 group-hover:bg-transparent transition-colors duration-500"></div>
+<div class="w-full h-full bg-cover bg-center transform group-hover:scale-105 transition-transform duration-700" data-alt="A master chef in traditional attire delicately garnishing a large pot of biryani, warm ambient lighting, elegant kitchen setting, capturing the essence of culinary heritage and luxury." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuCV-Rvll9PKzxyVON1DxWvs2J_TJtuHgzZydKBk1ZiM4s69XftlqOitNdDMk-1eL666aaJj7X2TQ9UpdU8HGB4iispVUGOq6ILox_MANE19UCSFhFXcoby5w-OlG1WcEuei2eYxN5YLK4axZllgIiSkWzwp1fGlbSC5ULZ4UOBD1lF9xkJaWkdYjs4BZImwNg_iYWvm0QAWpzMEbd_VKjswwN2WMqziJg2MqvkKUT1PFDmM6kJXdW-dzA&quot;);"></div>
+<!-- Floating decorative element -->
+<div class="absolute -bottom-6 -right-6 w-32 h-32 bg-surface-container rounded-full flex items-center justify-center border border-outline-variant/30 z-20">
+<span class="font-headline-md text-primary text-center leading-tight">25+<br><span class="text-sm font-label-md text-on-surface-variant">Years</span></span>
+</div>
+</div>
+<div class="flex flex-col items-start space-y-6">
+<h3 class="font-label-md text-label-md text-primary tracking-widest uppercase flex items-center gap-4">
+<span class="w-12 h-[1px] bg-primary"></span> Our Heritage
+                </h3>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+                    A Legacy of Spices &amp; Royal Hospitality
+                </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                    For over two decades, D Bapi's has been the custodian of an ancestral biryani recipe, whispered down through generations. We don't just cook; we craft experiences that transport you to the grand dining halls of old Bengal. Every grain of rice tells a story of meticulous preparation and uncompromising quality.
+                </p>
+<div class="pt-4">
+<button class="group flex items-center gap-2 text-primary font-button-text hover:text-primary-fixed transition-colors">
+                        Read Full Story 
+                        <span class="material-symbols-outlined transform group-hover:translate-x-2 transition-transform">trending_flat</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-container-lowest" id="menu">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-12">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Signature Menu</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">Curated delicacies prepared with hand-ground spices and the finest ingredients.</p>
+</div>
+<!-- Tabs -->
+<div class="flex overflow-x-auto no-scrollbar justify-start md:justify-center gap-4 mb-12 pb-2">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label-md whitespace-nowrap shadow-md">All Signatures</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md whitespace-nowrap transition-colors">Classic Biryani</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md whitespace-nowrap transition-colors">Mutton Special</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary font-label-md whitespace-nowrap transition-colors">Royal Combos</button>
+</div>
+<!-- Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-[#F8F6F2] rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 shadow-[0_24px_40px_-15px_rgba(0,0,0,0.15)] hover:shadow-[0_30px_50px_-15px_rgba(212,175,55,0.15)] relative">
+<div class="absolute top-4 left-4 z-10 bg-secondary-container text-on-secondary-container font-label-md text-xs px-3 py-1 rounded-full uppercase tracking-wider">
+                        Chef's Special
+                    </div>
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500" data-alt="Exquisite presentation of Kolkata style Mutton Biryani with a perfectly cooked potato and egg on top, served on premium white ceramicware against a soft warm white background, studio lighting." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuC9qGyAOoPPafrfYjIv7QREPZEWW8npgDU7Y3sYGETJMAXBe0W_D0GzbaAO0gU3TKuYWjkVMjVgzFiV2GK_Woh0d2iil_gcD-okF2F_hWsUtnwiJlclkA-VgukwhWQE4dnkrMCSSSrROnrmzMbCG9guX_TkEYlU5m84lIvFnUsTRzBDySo5lHkHNWRA_cavGbFna0AThe5dpYx0EjKAckubyevD-Ct5XSzzg7PlPJcx6rrlx8f8JKsQ0A&quot;);"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-xl text-[#111111]">Royal Mutton Biryani</h3>
+<span class="font-label-md text-primary-container text-lg"></span>
+</div>
+<p class="font-body-md text-[#333333] mb-6 text-sm line-clamp-2">Tender mutton pieces marinated overnight in secret spices, slow-cooked with long-grain basmati rice, signature potato, and egg.</p>
+<button class="w-full py-3 border-2 border-[#111111] text-[#111111] font-button-text rounded-lg hover:bg-[#111111] hover:text-[#F8F6F2] transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> View Details
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-[#F8F6F2] rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 shadow-[0_24px_40px_-15px_rgba(0,0,0,0.15)] hover:shadow-[0_30px_50px_-15px_rgba(212,175,55,0.15)] relative">
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500" data-alt="Delicious Chicken Chaap dish with rich, creamy gravy, garnished with fresh herbs, presented elegantly on a minimalist plate against a light background." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuARMC1Lg-JcRn8y2cdZ5GPCuwIuFuEbYIkFOR2cfVuL2Wl153LuVqix-Ymvp9Z0XnDzLnEUjO-wym6KTysgnZ08kzFj1Il411JF5tWuOY__VKFynX3uXxY87ZG5WcYToC6A18zk8tFR5KXq4xAW9oviGkafmNGZF1bfhukcdHfOSn4opjf58Cqb8vLhC-EdKQmiItIYoE4Mh2icLlnx8iOX4uXJeBvAyJLFTdJ-Arv0AlnL9swjgFjU-g&quot;);"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-xl text-[#111111]">Chicken Chaap</h3>
+<span class="font-label-md text-primary-container text-lg"></span>
+</div>
+<p class="font-body-md text-[#333333] mb-6 text-sm line-clamp-2">Slow-roasted chicken leg in a rich, aromatic poppy seed and cashew nut gravy. The perfect accompaniment.</p>
+<button class="w-full py-3 border-2 border-[#111111] text-[#111111] font-button-text rounded-lg hover:bg-[#111111] hover:text-[#F8F6F2] transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> View Details
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-[#F8F6F2] rounded-2xl overflow-hidden group hover:-translate-y-2 transition-all duration-300 shadow-[0_24px_40px_-15px_rgba(0,0,0,0.15)] hover:shadow-[0_30px_50px_-15px_rgba(212,175,55,0.15)] relative">
+<div class="h-64 overflow-hidden relative">
+<div class="w-full h-full bg-cover bg-center transform group-hover:scale-105 transition-transform duration-500" data-alt="Traditional Firni dessert served in small earthen clay pots (matkas), garnished with saffron strands and chopped pistachios, soft lighting emphasizing the creamy texture." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuD-Rtu68Mmbsq7z_x2GLzfQAXgrTQjVX2hk6zp1KfFaSY3qcftYGwIYvrrfzKVasDpA6IlK3MN255FNS2zcTkGEQE4S2A4HkePJ6R0prGsNQLfD4h1W4xdBoxL_05TKHunwjpNym9boLoLcRJ18TdJoai6tYkelpBHFabaGAxin4iAXLBCemisL2flvr3raHgg8jzsADMZS78jHoqj4aN04HqDlSP-K7tVpJJYeCV3tf2RUIYewMaUzWw&quot;);"></div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-md text-xl text-[#111111]">Shahi Firni</h3>
+<span class="font-label-md text-primary-container text-lg"></span>
+</div>
+<p class="font-body-md text-[#333333] mb-6 text-sm line-clamp-2">Classic ground rice pudding flavoured with saffron and cardamom, set in traditional earthen pots for an earthy aroma.</p>
+<button class="w-full py-3 border-2 border-[#111111] text-[#111111] font-button-text rounded-lg hover:bg-[#111111] hover:text-[#F8F6F2] transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">visibility</span> View Details
+                        </button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="text-primary hover:text-primary-container font-button-text underline decoration-2 underline-offset-4 transition-colors">
+                    Explore Full Menu
+                </button>
+</div>
+</div>
+</section>
+<!-- Why Choose Us Grid -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-surface-container">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">The D Bapi Promise</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Feature 1 -->
+<div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center hover:bg-surface-variant/50 transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl">local_florist</span>
+</div>
+<h4 class="font-headline-md text-xl text-on-surface mb-3">Fresh Spices</h4>
+<p class="font-body-md text-on-surface-variant text-sm">Hand-pounded daily to ensure maximum aroma and flavour in every bite.</p>
+</div>
+<!-- Feature 2 -->
+<div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center hover:bg-surface-variant/50 transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl">verified</span>
+</div>
+<h4 class="font-headline-md text-xl text-on-surface mb-3">Authentic Recipe</h4>
+<p class="font-body-md text-on-surface-variant text-sm">Staying true to the roots of Kolkata biryani lineage without compromise.</p>
+</div>
+<!-- Feature 3 -->
+<div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center hover:bg-surface-variant/50 transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl">cleaning_services</span>
+</div>
+<h4 class="font-headline-md text-xl text-on-surface mb-3">Strict Hygiene</h4>
+<p class="font-body-md text-on-surface-variant text-sm">State-of-the-art kitchens maintaining the highest standards of cleanliness.</p>
+</div>
+<!-- Feature 4 -->
+<div class="glass-panel p-8 rounded-2xl flex flex-col items-center text-center hover:bg-surface-variant/50 transition-colors">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center mb-6 border border-primary/30">
+<span class="material-symbols-outlined text-primary text-3xl">restaurant</span>
+</div>
+<h4 class="font-headline-md text-xl text-on-surface mb-3">Royal Ambience</h4>
+<p class="font-body-md text-on-surface-variant text-sm">Experience true hospitality in an elegant setting designed for the perfect meal.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Outlets -->
+<section class="py-section-padding-mobile md:py-section-padding-desktop bg-background" id="outlets">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 border-b border-outline-variant/30 pb-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Find Us</h2>
+<p class="font-body-md text-on-surface-variant">Experience dine-in or pick up from an outlet near you.</p>
+</div>
+<button class="mt-4 md:mt-0 text-primary font-button-text flex items-center gap-2 hover:text-primary-container transition-colors">
+                    View All Locations <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Outlet 1 -->
+<div class="border border-outline-variant/50 rounded-xl p-6 bg-surface-container-low hover:border-primary/50 transition-colors">
+<h3 class="font-headline-md text-lg text-on-surface mb-2">Ballygunge Place (Flagship)</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-6 h-12">6, Dr Amiya Bose Sarani Rd, near Patha Bhavan School, Kolkata – 700019</p>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">directions</span> Directions
+                        </button>
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">call</span> Call Now
+                        </button>
+</div>
+</div>
+<!-- Outlet 2 -->
+<div class="border border-outline-variant/50 rounded-xl p-6 bg-surface-container-low hover:border-primary/50 transition-colors">
+<h3 class="font-headline-md text-lg text-on-surface mb-2">Saltlake (Sector V)</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-6 h-12">11/16 EP Block, ground floor, Shaila tower, Bidhannagar, Kolkata – 700091</p>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">directions</span> Directions
+                        </button>
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">call</span> Call Now
+                        </button>
+</div>
+</div>
+<!-- Outlet 3 -->
+<div class="border border-outline-variant/50 rounded-xl p-6 bg-surface-container-low hover:border-primary/50 transition-colors">
+<h3 class="font-headline-md text-lg text-on-surface mb-2">New Town (Ecosuite)</h3>
+<p class="font-body-md text-on-surface-variant text-sm mb-6 h-12">1st floor, Ecosuite Business Tower, Action Area IID, Kolkata – 700157</p>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">directions</span> Directions
+                        </button>
+<button class="text-on-surface hover:text-primary flex items-center gap-2 text-sm font-label-md transition-colors">
+<span class="material-symbols-outlined text-sm">call</span> Call Now
+                        </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest w-full py-section-padding-mobile md:py-section-padding-desktop border-t border-outline-variant/20 relative z-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter max-w-container-max mx-auto mb-12">
+<div class="md:col-span-1">
+<a class="font-headline-md text-headline-md text-primary mb-6 block" href="#">D Bapi's Biriyani</a>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                    Traditional Taste, Royal Experience. Bringing the authentic flavors of Bengal to your table.
+                </p>
+<div class="flex space-x-4">
+<!-- Social Icons placeholder -->
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-primary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">play_arrow</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-4 font-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Menu</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Outlets</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Catering</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Franchise</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-wider">Legal</h4>
+<ul class="space-y-4 font-body-md">
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Privacy Policy</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Terms of Service</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">FAQ</a></li>
+<li class=""><a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-on-surface mb-6 uppercase tracking-wider">Newsletter</h4>
+<p class="font-body-md text-on-surface-variant mb-4 text-sm">Subscribe for exclusive offers and secret menu drops.</p>
+<div class="relative">
+<input class="w-full bg-surface-dim border border-outline-variant rounded-lg px-4 py-3 text-on-surface focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors font-body-md" placeholder="Your email address" type="email">
+<button class="absolute right-2 top-2 bottom-2 bg-primary text-on-primary px-4 rounded-md font-button-text text-sm hover:bg-primary-container transition-colors">
+                        Join
+                    </button>
+</div>
+</div>
+</div>
+<div class="px-gutter max-w-container-max mx-auto text-center border-t border-outline-variant/20 pt-8">
+<p class="font-body-md text-sm text-on-surface-variant">
+                © 2024 D Bapi's Biriyani Shop. All Rights Reserved. Traditional Taste, Royal Experience.
+            </p>
+</div>
+</footer>
+
+
+
+
+</body></html>
