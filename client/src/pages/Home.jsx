@@ -164,7 +164,7 @@ const Home = () => {
               A Legacy of Spices & Royal Hospitality
             </h2>
             <p className="mt-6 text-sm leading-7 text-on-surface-variant md:text-base">
-              For over two decades, D Bapi&apos;s has been the custodian of an ancestral biryani
+              For over two decades, D Bapi has been the custodian of an ancestral biryani
               recipe, whispered down through generations. We don&apos;t just cook; we craft
               experiences that transport you to the grand dining halls of old Bengal. Every grain of
               rice tells a story of meticulous preparation and uncompromising quality.

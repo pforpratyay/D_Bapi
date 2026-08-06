@@ -7,7 +7,7 @@ const Footer = () => {
       <div className="mx-auto grid max-w-container grid-cols-1 gap-10 px-page py-16 md:grid-cols-[1.2fr_1fr_1fr] md:py-12">
         <div>
           <Link className="font-display text-3xl font-bold text-primary" to="/">
-            D Bapi&apos;s Biriyani
+            D Bapi Biriyani
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-7 text-on-surface-variant">
             Traditional Taste, Royal Experience. Bringing the authentic flavors of Bengal to your
@@ -28,7 +28,7 @@ const Footer = () => {
         </nav>
 
         <p className="text-sm leading-6 text-on-surface-variant md:pt-2 md:text-right">
-          © 2024 D Bapi&apos;s Biriyani. All Rights Reserved. Crafted for Royalty.
+          © 2024 D Bapi Biriyani. All Rights Reserved. Crafted for Royalty.
         </p>
       </div>
     </footer>

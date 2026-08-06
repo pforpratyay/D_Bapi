@@ -57,9 +57,9 @@ const MobileNav = () => {
             ))}
           </nav>
 
-          <Button onClick={() => setIsOpen(false)} to="/contact" variant="primary">
+          {/* <Button onClick={() => setIsOpen(false)} to="/contact" variant="primary">
             Book a Table
-          </Button>
+          </Button> */}
         </div>
       ) : null}
     </div>
