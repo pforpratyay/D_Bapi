@@ -1,18 +1,27 @@
-<!DOCTYPE html><html class="dark" lang="en"><head>
-<meta charset="utf-8">
-<meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>Outlets - D Bapi's Biriyani</title>
-<!-- Material Symbols -->
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<!-- Google Fonts -->
-<link href="https://fonts.googleapis.com" rel="preconnect">
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<!-- Tailwind CSS -->
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<!-- Tailwind Theme Config -->
-<script id="tailwind-config">
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Outlets - ABC's Biriyani</title>
+    <!-- Material Symbols -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Tailwind Theme Config -->
+    <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
@@ -104,158 +113,195 @@
             }
         }
     </script>
-<style>
+    <style>
         .glass-panel {
             background: rgba(19, 19, 19, 0.6);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(212, 175, 55, 0.2);
         }
+
         .luxury-shadow {
             box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
         }
+
         .hero-gradient {
-            background: linear-gradient(180deg, rgba(19,19,19,0.2) 0%, rgba(19,19,19,1) 100%);
+            background: linear-gradient(180deg, rgba(19, 19, 19, 0.2) 0%, rgba(19, 19, 19, 1) 100%);
         }
     </style>
 </head>
-<body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary selection:text-on-primary">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-xl border-b border-primary/20 shadow-2xl flex justify-between items-center px-margin-page py-4 transition-all active:scale-95">
-<div class="font-headline-md text-headline-md text-primary tracking-tighter">
-            D Bapi's Biriyani
+
+<body
+    class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col selection:bg-primary selection:text-on-primary">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 w-full z-50 bg-background/70 backdrop-blur-xl border-b border-primary/20 shadow-2xl flex justify-between items-center px-margin-page py-4 transition-all active:scale-95">
+        <div class="font-headline-md text-headline-md text-primary tracking-tighter">
+            ABC's Biriyani
         </div>
-<div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
-<a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Home</a>
-<a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Menu</a>
-<a class="text-primary border-b-2 border-primary pb-1" href="#">Outlets</a>
+        <div class="hidden md:flex items-center gap-8 font-label-md text-label-md">
+            <a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300"
+                href="#">Home</a>
+            <a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300"
+                href="#">Menu</a>
+            <a class="text-primary border-b-2 border-primary pb-1" href="#">Outlets</a>
 
-<a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300" href="#">Contact</a>
-</div>
-
-<!-- Mobile Menu Icon (Placeholder for functionality) -->
-<button class="md:hidden text-primary">
-<span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
-</button>
-</nav>
-<!-- Main Content -->
-<main class="flex-grow pt-[80px]">
-<!-- Hero Section -->
-<section class="relative h-[40vh] min-h-[300px] flex items-center justify-center overflow-hidden">
-<div class="absolute inset-0 bg-cover bg-center opacity-40" data-alt="A grand, opulent dining hall interior of a luxury heritage restaurant. Warm, golden lighting illuminates rich mahogany tables and plush velvet seating. The atmosphere is inviting and majestic, featuring subtle gold filigree details on the walls. High contrast, cinematic lighting, photorealistic, premium hospitality aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB77EPs40juU4cG-GxDy9dgAB_xfcCGyimnaVzZkv3WEC1D3ZjqIxb9RE2TN-KpI3EJS0Cwu6YWByFzMjrQPM-LwWkDxZx4Y6RxRqgMO4Zd8GnLdmyTY_IZZ7VgQS3JbTA0_P3BwlOUPL-fQLd0wgkpmd_mn3i32MzqlzNX6JfuI7I3thdh_XXwcsMunxN294RJRr_ulvhVADKXyG7AZuvH_w8yB0ZJagz9FpY8YzLOY3rIrLGMMODC9Q&quot;);"></div>
-<div class="absolute inset-0 hero-gradient"></div>
-<div class="relative z-10 text-center px-margin-page">
-<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">Our Locations</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Experience Royal Hospitality across our signature dining rooms.</p>
-</div>
-</section>
-<!-- Outlets Grid -->
-<section class="px-margin-page py-section-padding-mobile md:py-section-padding-desktop bg-background">
-<div class="max-w-container-max mx-auto">
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
-<!-- Outlet Card 1: Ballygunge -->
-<div class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
-<div class="h-64 overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Exterior view of a premium flagship restaurant located in a heritage building in Ballygunge. The facade is illuminated with warm, inviting lights against a twilight sky. Elegant signage reading 'D Bapi's Biriyani' in gold lettering. The setting is luxurious and traditional, conveying a sense of established culinary excellence." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDEuH2gc4ln3LBcOAWICQ8zH7avvTqwvNnAK3Bd4JQ1OFGDD8uUjgysS9lqvurhq2LzFugum23BtC4gaWUt74jqkX8-pknMZRbto2V61Xbij-AmyQiH2YTwJPyml8r_OKJP1ix-TfmTI4GPvQYy028NWzTMlxVehdvkleDEvT9NZZXI9Ffk-dN3Xhg4sBiBURhvNn_Df50n-24NuWBCRaNclnuARwFMPw9WHDShOn7aWJigYxCDSY-OUw&quot;);"></div>
-<div class="absolute top-4 right-4 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-widest shadow-md">
-                                 Flagship
-                             </div>
-</div>
-<div class="p-6 flex-grow flex flex-col">
-<h2 class="font-headline-md text-headline-md text-primary mb-2">Ballygunge Place</h2>
-<div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary mt-1">location_on</span>
-<p class="">12/A, Ballygunge Place, Kolkata - 700019</p>
-</div>
-<div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary">schedule</span>
-<p class="">11:30 AM - 11:00 PM</p>
-</div>
-<div class="mt-auto flex flex-col gap-3">
-<a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2" href="#">
-<span class="material-symbols-outlined">map</span> Get Directions
-                                </a>
-<a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2" href="tel:+919876543210">
-<span class="material-symbols-outlined">call</span> +91 98765 43210
-                                </a>
-</div>
-</div>
-</div>
-<!-- Outlet Card 2: Saltlake -->
-<div class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
-<div class="h-64 overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Modern, sophisticated interior of a fine-dining restaurant in a corporate hub setting. Sleek glass windows overlook city lights. Inside, elegant tables are set with fine cutlery and warm, ambient lighting. The design blends contemporary luxury with subtle heritage elements, appealing to business diners." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA7ItUIIKokjN01W-WJMXH9DZmC7F_oYF5EXYJ5oKo251AwfsFzCHFTvpANY_hWgmRbcPVTvltjPNIHJkwCinMqxLTxjjTUW3UcipQKcOR8wXfFNPRmPSRDFU3gmFhyZqjSgBffUlIYaNsRedMFQFwjW26q65nZui-KY8rIi866vn5f9UZue8XPRbpnT3EOJvS7jsLgaD17CTmcha1gf350u7gNv2dASURNW4p8y3LJz9LMsmsnXTLoPg&quot;);"></div>
-</div>
-<div class="p-6 flex-grow flex flex-col">
-<h2 class="font-headline-md text-headline-md text-primary mb-2">Saltlake (Sector V)</h2>
-<div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary mt-1">location_on</span>
-<p class="">Infinity Benchmark, Ground Floor, Sector V, Salt Lake, Kolkata - 700091</p>
-</div>
-<div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary">schedule</span>
-<p class="">12:00 PM - 11:30 PM</p>
-</div>
-<div class="mt-auto flex flex-col gap-3">
-<a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2" href="#">
-<span class="material-symbols-outlined">map</span> Get Directions
-                                </a>
-<a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2" href="tel:+919876543211">
-<span class="material-symbols-outlined">call</span> +91 98765 43211
-                                </a>
-</div>
-</div>
-</div>
-<!-- Outlet Card 3: New Town -->
-<div class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
-<div class="h-64 overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="A spacious, contemporary restaurant exterior in a modern township development. Wide glass frontage with warm golden lighting spilling out into the evening. The architecture is clean and modern, while the interior hints at opulent dining. High-end, premium aesthetic." style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA7eJFOBSyJ3qyQQWsL3bmGR3mUpBh2zck6MPi5KMhboSnEmEV5-d2_W9s2jXshame-3CKG4MMwa0sxCY49jjWODRu53Ekb37tOV1-0zuc5r-Vixl34eI1AZOlQTJ2kQY7udXSj-XnKAoWhw8-09F9F0G3EZ97iVYwmkrf1YMUIW653uC0J8Kwe6v8feDbrxO35q6k6OEQ6fdoBzekR4aFVy2P_C8gdS4GenbGcP52I4XKzIF3wufqGdA&quot;);"></div>
-</div>
-<div class="p-6 flex-grow flex flex-col">
-<h2 class="font-headline-md text-headline-md text-primary mb-2">New Town (Ecosuite)</h2>
-<div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary mt-1">location_on</span>
-<p class="">Ecosuite Business Park, Action Area II, New Town, Kolkata - 700156</p>
-</div>
-<div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
-<span class="material-symbols-outlined text-primary">schedule</span>
-<p class="">11:30 AM - 11:00 PM</p>
-</div>
-<div class="mt-auto flex flex-col gap-3">
-<a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2" href="#">
-<span class="material-symbols-outlined">map</span> Get Directions
-                                </a>
-<a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2" href="tel:+919876543212">
-<span class="material-symbols-outlined">call</span> +91 98765 43212
-                                </a>
-</div>
-</div>
-</div>
-</div>
-<!-- Reference Image Inclusion (Hidden visually if it disrupts layout, but required by prompt. Placed contextually here) -->
-<div class="mt-16 text-center opacity-50 hidden">
-<img alt="Outlet Reference Details" class="mx-auto h-32 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPNfxkDnSf0eLyZI4tkKHtr1Y3BnKqI8QtlYuWSDkuAKy2S_-XkvttbTDAKa2bt8mT5N9zsW0YYtD4nfnPCOJc7-I1Oh_a9afwDpiYFwyfnyPUMod1z5cKGOhwe2H3lS4lPfNarKYslQcEJWc7qhD5Rn4sR0Y2ypMaJPi1Cv5wf9mjYdnzp58Ba-tYcEBYImLZ3tAA3APSB7wqY1BkRhkJHbSkmHixQOaYwnlNSl7JuSRJLpg2Nl4TFdX7kg71LZ0gLBE">
-</div>
-</div>
-</section>
-</main>
-<!-- Footer -->
-<footer class="w-full bg-surface-container-lowest border-t border-primary/10 flex flex-col md:flex-row justify-between items-center px-margin-page py-section-padding-mobile md:py-12 opacity-80 hover:opacity-100 transition-opacity">
-<div class="font-headline-md text-headline-md text-primary mb-6 md:mb-0">
-            D Bapi's Biriyani
+            <a class="text-on-surface hover:text-primary transition-colors hover:text-primary-fixed-dim duration-300"
+                href="#">Contact</a>
         </div>
-<div class="flex flex-wrap justify-center gap-6 font-body-md text-body-md text-on-surface-variant">
-<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
-<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
-<a class="hover:text-primary transition-colors" href="#">Careers</a>
-<a class="hover:text-primary transition-colors" href="#">Sustainability</a>
-</div>
-<div class="mt-6 md:mt-0 font-body-md text-body-md text-on-surface-variant text-center md:text-right">
-            © 2024 D Bapi's Biriyani. All Rights Reserved. Crafted for Royalty.
+
+        <!-- Mobile Menu Icon (Placeholder for functionality) -->
+        <button class="md:hidden text-primary">
+            <span class="material-symbols-outlined" style="font-size: 28px;">menu</span>
+        </button>
+    </nav>
+    <!-- Main Content -->
+    <main class="flex-grow pt-[80px]">
+        <!-- Hero Section -->
+        <section class="relative h-[40vh] min-h-[300px] flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-cover bg-center opacity-40"
+                data-alt="A grand, opulent dining hall interior of a luxury heritage restaurant. Warm, golden lighting illuminates rich mahogany tables and plush velvet seating. The atmosphere is inviting and majestic, featuring subtle gold filigree details on the walls. High contrast, cinematic lighting, photorealistic, premium hospitality aesthetic."
+                style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuB77EPs40juU4cG-GxDy9dgAB_xfcCGyimnaVzZkv3WEC1D3ZjqIxb9RE2TN-KpI3EJS0Cwu6YWByFzMjrQPM-LwWkDxZx4Y6RxRqgMO4Zd8GnLdmyTY_IZZ7VgQS3JbTA0_P3BwlOUPL-fQLd0wgkpmd_mn3i32MzqlzNX6JfuI7I3thdh_XXwcsMunxN294RJRr_ulvhVADKXyG7AZuvH_w8yB0ZJagz9FpY8YzLOY3rIrLGMMODC9Q&quot;);">
+            </div>
+            <div class="absolute inset-0 hero-gradient"></div>
+            <div class="relative z-10 text-center px-margin-page">
+                <h1
+                    class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-4">
+                    Our Locations</h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Experience Royal
+                    Hospitality across our signature dining rooms.</p>
+            </div>
+        </section>
+        <!-- Outlets Grid -->
+        <section class="px-margin-page py-section-padding-mobile md:py-section-padding-desktop bg-background">
+            <div class="max-w-container-max mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                    <!-- Outlet Card 1: Ballygunge -->
+                    <div
+                        class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
+                        <div class="h-64 overflow-hidden relative">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Exterior view of a premium flagship restaurant located in a heritage building in Ballygunge. The facade is illuminated with warm, inviting lights against a twilight sky. Elegant signage reading 'ABC's Biriyani' in gold lettering. The setting is luxurious and traditional, conveying a sense of established culinary excellence."
+                                style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuDEuH2gc4ln3LBcOAWICQ8zH7avvTqwvNnAK3Bd4JQ1OFGDD8uUjgysS9lqvurhq2LzFugum23BtC4gaWUt74jqkX8-pknMZRbto2V61Xbij-AmyQiH2YTwJPyml8r_OKJP1ix-TfmTI4GPvQYy028NWzTMlxVehdvkleDEvT9NZZXI9Ffk-dN3Xhg4sBiBURhvNn_Df50n-24NuWBCRaNclnuARwFMPw9WHDShOn7aWJigYxCDSY-OUw&quot;);">
+                            </div>
+                            <div
+                                class="absolute top-4 right-4 bg-primary text-on-primary font-label-md text-label-md px-3 py-1 rounded-full uppercase tracking-widest shadow-md">
+                                Flagship
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h2 class="font-headline-md text-headline-md text-primary mb-2">Ballygunge Place</h2>
+                            <div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                                <p class="">12/A, Ballygunge Place, Kolkata - 700019</p>
+                            </div>
+                            <div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary">schedule</span>
+                                <p class="">11:30 AM - 11:00 PM</p>
+                            </div>
+                            <div class="mt-auto flex flex-col gap-3">
+                                <a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2"
+                                    href="#">
+                                    <span class="material-symbols-outlined">map</span> Get Directions
+                                </a>
+                                <a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2"
+                                    href="tel:+919876543210">
+                                    <span class="material-symbols-outlined">call</span> +91 98765 43210
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Outlet Card 2: Saltlake -->
+                    <div
+                        class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
+                        <div class="h-64 overflow-hidden relative">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="Modern, sophisticated interior of a fine-dining restaurant in a corporate hub setting. Sleek glass windows overlook city lights. Inside, elegant tables are set with fine cutlery and warm, ambient lighting. The design blends contemporary luxury with subtle heritage elements, appealing to business diners."
+                                style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA7ItUIIKokjN01W-WJMXH9DZmC7F_oYF5EXYJ5oKo251AwfsFzCHFTvpANY_hWgmRbcPVTvltjPNIHJkwCinMqxLTxjjTUW3UcipQKcOR8wXfFNPRmPSRDFU3gmFhyZqjSgBffUlIYaNsRedMFQFwjW26q65nZui-KY8rIi866vn5f9UZue8XPRbpnT3EOJvS7jsLgaD17CTmcha1gf350u7gNv2dASURNW4p8y3LJz9LMsmsnXTLoPg&quot;);">
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h2 class="font-headline-md text-headline-md text-primary mb-2">Saltlake (Sector V)</h2>
+                            <div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                                <p class="">Infinity Benchmark, Ground Floor, Sector V, Salt Lake, Kolkata - 700091</p>
+                            </div>
+                            <div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary">schedule</span>
+                                <p class="">12:00 PM - 11:30 PM</p>
+                            </div>
+                            <div class="mt-auto flex flex-col gap-3">
+                                <a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2"
+                                    href="#">
+                                    <span class="material-symbols-outlined">map</span> Get Directions
+                                </a>
+                                <a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2"
+                                    href="tel:+919876543211">
+                                    <span class="material-symbols-outlined">call</span> +91 98765 43211
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Outlet Card 3: New Town -->
+                    <div
+                        class="glass-panel rounded-xl overflow-hidden group hover:scale-[1.02] transition-transform duration-300 luxury-shadow flex flex-col">
+                        <div class="h-64 overflow-hidden relative">
+                            <div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500"
+                                data-alt="A spacious, contemporary restaurant exterior in a modern township development. Wide glass frontage with warm golden lighting spilling out into the evening. The architecture is clean and modern, while the interior hints at opulent dining. High-end, premium aesthetic."
+                                style="background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA7eJFOBSyJ3qyQQWsL3bmGR3mUpBh2zck6MPi5KMhboSnEmEV5-d2_W9s2jXshame-3CKG4MMwa0sxCY49jjWODRu53Ekb37tOV1-0zuc5r-Vixl34eI1AZOlQTJ2kQY7udXSj-XnKAoWhw8-09F9F0G3EZ97iVYwmkrf1YMUIW653uC0J8Kwe6v8feDbrxO35q6k6OEQ6fdoBzekR4aFVy2P_C8gdS4GenbGcP52I4XKzIF3wufqGdA&quot;);">
+                            </div>
+                        </div>
+                        <div class="p-6 flex-grow flex flex-col">
+                            <h2 class="font-headline-md text-headline-md text-primary mb-2">New Town (Ecosuite)</h2>
+                            <div class="flex items-start gap-3 mb-4 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+                                <p class="">Ecosuite Business Park, Action Area II, New Town, Kolkata - 700156</p>
+                            </div>
+                            <div class="flex items-center gap-3 mb-6 text-on-surface-variant font-body-md text-body-md">
+                                <span class="material-symbols-outlined text-primary">schedule</span>
+                                <p class="">11:30 AM - 11:00 PM</p>
+                            </div>
+                            <div class="mt-auto flex flex-col gap-3">
+                                <a class="w-full text-center bg-transparent border-2 border-primary text-primary font-button-text text-button-text py-3 rounded hover:bg-primary/10 transition-colors flex items-center justify-center gap-2"
+                                    href="#">
+                                    <span class="material-symbols-outlined">map</span> Get Directions
+                                </a>
+                                <a class="w-full text-center bg-surface-container-high text-primary font-button-text text-button-text py-3 rounded hover:bg-surface-bright transition-colors flex items-center justify-center gap-2"
+                                    href="tel:+919876543212">
+                                    <span class="material-symbols-outlined">call</span> +91 98765 43212
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Reference Image Inclusion (Hidden visually if it disrupts layout, but required by prompt. Placed contextually here) -->
+                <div class="mt-16 text-center opacity-50 hidden">
+                    <img alt="Outlet Reference Details" class="mx-auto h-32 object-contain"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPNfxkDnSf0eLyZI4tkKHtr1Y3BnKqI8QtlYuWSDkuAKy2S_-XkvttbTDAKa2bt8mT5N9zsW0YYtD4nfnPCOJc7-I1Oh_a9afwDpiYFwyfnyPUMod1z5cKGOhwe2H3lS4lPfNarKYslQcEJWc7qhD5Rn4sR0Y2ypMaJPi1Cv5wf9mjYdnzp58Ba-tYcEBYImLZ3tAA3APSB7wqY1BkRhkJHbSkmHixQOaYwnlNSl7JuSRJLpg2Nl4TFdX7kg71LZ0gLBE">
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full bg-surface-container-lowest border-t border-primary/10 flex flex-col md:flex-row justify-between items-center px-margin-page py-section-padding-mobile md:py-12 opacity-80 hover:opacity-100 transition-opacity">
+        <div class="font-headline-md text-headline-md text-primary mb-6 md:mb-0">
+            ABC's Biriyani
         </div>
-</footer>
+        <div class="flex flex-wrap justify-center gap-6 font-body-md text-body-md text-on-surface-variant">
+            <a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+            <a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+            <a class="hover:text-primary transition-colors" href="#">Careers</a>
+            <a class="hover:text-primary transition-colors" href="#">Sustainability</a>
+        </div>
+        <div class="mt-6 md:mt-0 font-body-md text-body-md text-on-surface-variant text-center md:text-right">
+            © 2024 ABC's Biriyani. All Rights Reserved. Crafted for Royalty.
+        </div>
+    </footer>
 
 
 
 
-</body></html>
+</body>
+
+</html>

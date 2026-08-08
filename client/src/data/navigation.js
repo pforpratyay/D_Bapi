@@ -1,13 +1,7 @@
-export const navItems = [
-  { label: 'Home', to: '/', end: true },
-  { label: 'Menu', to: '/menu' },
-  { label: 'Outlets', to: '/outlets' },
-  { label: 'Contact', to: '/contact' },
-]
+/**
+ * @deprecated Prefer `siteConfig` from `src/config/site.config.js`
+ */
+import { siteConfig } from '../config'
 
-export const footerLinks = [
-  { label: 'Privacy Policy', to: '/' },
-  { label: 'Terms of Service', to: '/' },
-  { label: 'Careers', to: '/' },
-  { label: 'Sustainability', to: '/' },
-]
+export const navItems = siteConfig.navigation.items
+export const footerLinks = siteConfig.navigation.footerLinks

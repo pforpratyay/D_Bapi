@@ -1,122 +1,93 @@
-// import SectionHeader from '../components/ui/SectionHeader'
-
-// const Contact = () => {
-//   return (
-//     <section className="px-page py-section-mobile md:py-section-desktop">
-//       <SectionHeader
-//         eyebrow="Contact"
-//         subtitle="Contact information and inquiry form will be implemented in a later step."
-//         title="Contact Royalty"
-//       />
-//     </section>
-//   )
-// }
-
-// export default Contact
-
 import ContactInfoCard from '../components/restaurant/ContactInfoCard'
 import Button from '../components/ui/Button'
 import FoodImage from '../components/ui/FoodImage'
 import GlassCard from '../components/ui/GlassCard'
+import Reveal from '../components/ui/Reveal'
 import SectionHeader from '../components/ui/SectionHeader'
+import { useSiteConfig } from '../hooks/useSiteConfig'
 
 const Contact = () => {
+  const { brand, contact } = useSiteConfig()
+  const { hero, office, phone, email, image, form } = contact
+
   return (
     <>
-      {/* Hero Section */}
-      <section className="bg-background px-page py-24 text-center md:py-32">
-        <SectionHeader
-          eyebrow="Get In Touch"
-          title="Contact Royalty"
-          subtitle="Reach out to us to experience the true essence of authentic Bengali biriyani, crafted with royal heritage and served with warmth."
-        />
+      <section className="bg-background px-page py-16 text-center sm:py-24 md:py-32">
+        <div className="animate-fade-in-up">
+          <SectionHeader eyebrow={hero.eyebrow} title={hero.title} subtitle={hero.subtitle} />
+        </div>
       </section>
 
-      {/* Contact Section */}
-      <section className="bg-background px-page pb-section-mobile md:pb-section-desktop">
-        <div className="mx-auto grid max-w-container grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-gutter">
+      <section className="bg-background px-page pb-24 md:pb-section-desktop">
+        <div className="mx-auto grid max-w-container grid-cols-1 gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-gutter">
+          <div className="flex flex-col gap-5 sm:gap-8 lg:col-span-5">
+            <Reveal>
+              <ContactInfoCard icon="location_on" title={office.title}>
+                {office.lines.map((line) => (
+                  <p key={line}>{line}</p>
+                ))}
+              </ContactInfoCard>
+            </Reveal>
 
-          {/* Left Column */}
-          <div className="flex flex-col gap-8 lg:col-span-5">
+            <Reveal delay={80}>
+              <ContactInfoCard icon="call" title={phone.title}>
+                <a href={`tel:${phone.tel}`} className="transition-colors hover:text-primary">
+                  {phone.display}
+                </a>
+              </ContactInfoCard>
+            </Reveal>
 
-            <ContactInfoCard
-              icon="location_on"
-              title="Corporate Office"
-            >
-              <p>Mumtaz Estate,</p>
-              <p>Kolkata, West Bengal</p>
-              <p>India</p>
-            </ContactInfoCard>
+            <Reveal delay={140}>
+              <ContactInfoCard icon="mail" title={email.title}>
+                <a
+                  href={`mailto:${email.address}`}
+                  className="break-all transition-colors hover:text-primary"
+                >
+                  {email.address}
+                </a>
+              </ContactInfoCard>
+            </Reveal>
 
-            <ContactInfoCard
-              icon="call"
-              title="Phone"
-            >
-              <a
-                href="tel:9903975614"
-                className="transition-colors hover:text-primary"
-              >
-                99039 75614
-              </a>
-            </ContactInfoCard>
-
-            <ContactInfoCard
-              icon="mail"
-              title="Email"
-            >
-              <a
-                href="mailto:royalty@dbapisbiriyani.com"
-                className="transition-colors hover:text-primary"
-              >
-                royalty@dbapisbiriyani.com
-              </a>
-            </ContactInfoCard>
-
-            <FoodImage
-              alt="ABC's Biriyani"
-              className="h-64"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD3BszwEfCs0quDhVwUaL4w30ksvlHZqJq_-P6V-5pY_LVR3838h1TR1R9jn3K-8vUikejqA7RsXG-einkTzqXJCQpE_ahBWOJF3z8R5JPCuV_ymdevgYdNjfTJQkB8MCfoRoG4ttTODHV07sGoinWavAXKyRm-5aT_YSOV6VYENizcWs_Y7j_5L5CiB_qnqMaJbC74xdbLdw-H86LqTsInB0Z20FtxYvklyv2BZizuzzJ1k4oEdlr2C5SeDtmNg9D9dM"
-            />
+            <Reveal delay={200}>
+              <FoodImage alt={`${brand.name} ambience`} className="h-48 sm:h-64" src={image} />
+            </Reveal>
           </div>
 
-          {/* Right Column */}
-          <div className="lg:col-span-7">
-              <GlassCard className="h-full p-8 md:p-12">
-              <h2 className="border-b border-primary/20 pb-4 font-display text-4xl font-semibold text-primary">
-                Send an Inquiry
+          <Reveal className="lg:col-span-7" delay={100}>
+            <GlassCard className="h-full p-5 sm:p-8 md:p-12">
+              <h2 className="border-b border-primary/20 pb-3 font-display text-2xl font-semibold text-primary sm:pb-4 sm:text-3xl md:text-4xl">
+                {form.title}
               </h2>
 
-              <form className="mt-8 space-y-6">
-                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              <form className="mt-6 space-y-5 sm:mt-8 sm:space-y-6" onSubmit={(e) => e.preventDefault()}>
+                <div className="grid grid-cols-1 gap-5 sm:gap-6 md:grid-cols-2">
                   <div>
                     <label
                       htmlFor="name"
-                      className="mb-2 block font-label text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant"
+                      className="mb-2 block font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant sm:text-xs"
                     >
-                      Full Name
+                      {form.fields.name.label}
                     </label>
-
                     <input
                       id="name"
                       type="text"
-                      placeholder="Your Name"
-                      className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-on-surface outline-none transition-colors focus:border-primary"
+                      placeholder={form.fields.name.placeholder}
+                      className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-sm text-on-surface outline-none transition-colors focus:border-primary sm:text-base"
                     />
                   </div>
 
                   <div>
                     <label
                       htmlFor="phone"
-                      className="mb-2 block font-label text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant"
+                      className="mb-2 block font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant sm:text-xs"
                     >
-                      Phone Number
+                      {form.fields.phone.label}
                     </label>
-
                     <input
                       id="phone"
                       type="tel"
-                      placeholder="Your Phone"
-                      className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-on-surface outline-none transition-colors focus:border-primary"
+                      placeholder={form.fields.phone.placeholder}
+                      className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-sm text-on-surface outline-none transition-colors focus:border-primary sm:text-base"
                     />
                   </div>
                 </div>
@@ -124,64 +95,56 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="email"
-                    className="mb-2 block font-label text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant"
+                    className="mb-2 block font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant sm:text-xs"
                   >
-                    Email Address
+                    {form.fields.email.label}
                   </label>
-
                   <input
                     id="email"
                     type="email"
-                    placeholder="your@email.com"
-                    className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-on-surface outline-none transition-colors focus:border-primary"
+                    placeholder={form.fields.email.placeholder}
+                    className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-sm text-on-surface outline-none transition-colors focus:border-primary sm:text-base"
                   />
                 </div>
 
                 <div>
                   <label
                     htmlFor="subject"
-                    className="mb-2 block font-label text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant"
+                    className="mb-2 block font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant sm:text-xs"
                   >
-                    Subject
+                    {form.fields.subject.label}
                   </label>
-
                   <select
                     id="subject"
-                    className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-on-surface outline-none transition-colors focus:border-primary"
+                    className="w-full rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-sm text-on-surface outline-none transition-colors focus:border-primary sm:text-base"
                   >
-                    <option>General Inquiry</option>
-                    <option>Bulk Ordering / Catering</option>
-                    <option>Feedback</option>
-                    <option>Franchise Opportunities</option>
+                    {form.fields.subject.options.map((opt) => (
+                      <option key={opt}>{opt}</option>
+                    ))}
                   </select>
                 </div>
 
                 <div>
                   <label
                     htmlFor="message"
-                    className="mb-2 block font-label text-xs font-semibold uppercase tracking-[0.2em] text-on-surface-variant"
+                    className="mb-2 block font-label text-[10px] font-semibold uppercase tracking-[0.2em] text-on-surface-variant sm:text-xs"
                   >
-                    Your Message
+                    {form.fields.message.label}
                   </label>
-
                   <textarea
                     id="message"
                     rows={5}
-                    placeholder="How can we serve you today?"
-                    className="w-full resize-none rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-on-surface outline-none transition-colors focus:border-primary"
+                    placeholder={form.fields.message.placeholder}
+                    className="w-full resize-none rounded border border-outline-variant bg-surface-container-high px-4 py-3 text-sm text-on-surface outline-none transition-colors focus:border-primary sm:text-base"
                   />
                 </div>
 
-                <Button
-                  type="submit"
-                  size="lg"
-                  className="w-full"
-                >
-                  Send Message
+                <Button type="submit" size="lg" className="w-full">
+                  {form.submitLabel}
                 </Button>
               </form>
-            </GlassCard>          
-          </div>
+            </GlassCard>
+          </Reveal>
         </div>
       </section>
     </>

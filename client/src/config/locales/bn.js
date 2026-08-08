@@ -1,0 +1,552 @@
+/**
+ * Bengali (বাংলা) content overlay.
+ * Deep-merged over site.config.js English defaults.
+ * Edit strings here — images / routes stay in the base config.
+ */
+const bn = {
+  brand: {
+    name: 'রয়্যাল টেবিল',
+    tagline: 'ফাইন ডাইনিং অভিজ্ঞতা',
+    titleSuffix: 'রেস্তোরাঁ শোকেস',
+    hours: 'প্রতিদিন: সকাল ১১:৩০ - রাত ১১:০০',
+    footerBlurb:
+      'রেস্তোরাঁ মালিকদের জন্য প্রিমিয়াম ওয়েবসাইট শোকেস — অনলাইনে অসাধারণ উপস্থিতি গড়তে।',
+    copyrightNote: 'শোকেস ডেমো — এটি কোনো লাইভ রেস্তোরাঁ নয়।',
+  },
+
+  navigation: {
+    items: [
+      { label: 'হোম', to: '/', end: true },
+      { label: 'মেনু', to: '/menu' },
+      { label: 'আউটলেট', to: '/outlets' },
+      { label: 'যোগাযোগ', to: '/contact' },
+    ],
+    footerLinks: [
+      { label: 'হোম', to: '/' },
+      { label: 'মেনু', to: '/menu' },
+      { label: 'আউটলেট', to: '/outlets' },
+      { label: 'যোগাযোগ', to: '/contact' },
+    ],
+  },
+
+  home: {
+    hero: {
+      imageAlt: 'প্রিমিয়াম রেস্তোরাঁ ডাইনিং উপস্থাপনা',
+      badges: [
+        { icon: 'star', label: '১০ হাজার+ রিভিউতে ৪.৯/৫' },
+        { icon: 'restaurant', label: 'ডাইন-ইন অভিজ্ঞতা' },
+      ],
+      description:
+        'মুগ্ধ করার মতো প্রিমিয়াম ওয়েবসাইট অভিজ্ঞতা। লাইভে থিম বদলান, এইচডি ছবি দেখুন, এবং আপনার রেস্তোরাঁ অনলাইনে কেমন দেখাবে তা জানুন।',
+      primaryCta: { label: 'মেনু দেখুন', to: '/menu' },
+      secondaryCta: { label: 'আমাদের গল্প', to: '/#story' },
+    },
+    story: {
+      imageAlt: 'উজ্জ্বল ঐতিহ্যবাহী ভারতীয় মশলা ও মশলাদার',
+      eyebrow: 'আমাদের ঐতিহ্য',
+      title: 'যারা রাজকীয় প্রথম ছাপ চান, তাদের জন্য তৈরি',
+      body: 'এই শোকেস একটি সম্পূর্ণ রেস্তোরাঁ ডিজিটাল উপস্থিতি দেখায় — গল্প বলা, সিগনেচার মেনু, মাল্টি-লোকেশন খোঁজ এবং যোগাযোগ — এমন একটি ডিজাইন সিস্টেমে যা এক ট্যাপে ঐতিহ্যবাহী ভারতীয় জাঁকজমক থেকে আধুনিক, ভিনটেজ বা উপকূলীয় মুডে বদলে যায়।',
+      linkLabel: 'মেনু দেখুন',
+      stat: { value: '২৫+', label: 'বছর' },
+    },
+    menuPreview: {
+      title: 'সিগনেচার মেনু',
+      subtitle: 'এইচডি ফটোগ্রাফিসহ নির্বাচিত খাবার — আপনার আসল মেনুতে সহজে বদলান।',
+      viewAllLabel: 'সম্পূর্ণ মেনু দেখুন',
+    },
+    promises: {
+      title: 'আমাদের প্রতিশ্রুতি',
+      items: [
+        {
+          icon: 'local_florist',
+          title: 'তাজা উপকরণ',
+          description: 'প্রতিদিন সংগ্রহ করা উপকরণ — প্রতি প্লেটে সর্বোচ্চ স্বাদ ও সুগন্ধ।',
+        },
+        {
+          icon: 'verified',
+          title: 'সিগনেচার রেসিপি',
+          description: 'সময়ের পরীক্ষিত কৌশল, স্মরণীয় ডাইনিংয়ের জন্য পরিমার্জিত।',
+        },
+        {
+          icon: 'cleaning_services',
+          title: 'কঠোর স্বাস্থ্যবিধি',
+          description: 'আধুনিক রান্নাঘর — সর্বোচ্চ পরিচ্ছন্নতার মান বজায় রাখা।',
+        },
+        {
+          icon: 'restaurant',
+          title: 'সূক্ষ্ম পরিবেশ',
+          description: 'নিখুঁত খাবারের জন্য তৈরি সেটিংয়ে আন্তরিক আতিথেয়তা।',
+        },
+      ],
+    },
+    outlets: {
+      title: 'আমাদের খুঁজুন',
+      subtitle: 'আপনার আসল আউটলেটের জন্য প্রস্তুত মাল্টি-লোকেশন লেআউট।',
+      viewAllLabel: 'সব লোকেশন দেখুন',
+    },
+    gallery: {
+      title: 'গ্যালারি',
+      subtitle: 'ফুল-স্ক্রিন দেখতে যেকোনো ছবিতে ট্যাপ করুন।',
+      items: [
+        { id: 'gallery-1', imageKey: 'gallery1', alt: 'তামার হাঁড়িতে কলকাতা স্টাইল মাটন বিরিয়ানি' },
+        { id: 'gallery-2', imageKey: 'gallery2', alt: 'ঐতিহ্যবাহী বাঙালি থালি' },
+        { id: 'gallery-3', imageKey: 'gallery3', alt: 'রঙিন ভারতীয় মশলা' },
+        { id: 'gallery-4', imageKey: 'gallery4', alt: 'সুগন্ধি চিকেন বিরিয়ানি' },
+        { id: 'gallery-5', imageKey: 'gallery5', alt: 'তাজা গ্রিলড কাবাব' },
+        { id: 'gallery-6', imageKey: 'gallery6', alt: 'ধীরে রান্না করা কষা মাংস' },
+        { id: 'gallery-7', imageKey: 'gallery7', alt: 'ফাইন ডাইনিং পরিবেশ' },
+        { id: 'gallery-8', imageKey: 'gallery8', alt: 'রয়্যাল ভোজ উপভোগ' },
+        { id: 'gallery-9', imageKey: 'gallery9', alt: 'উষ্ণ সন্ধ্যার রেস্তোরাঁ' },
+        { id: 'gallery-10', imageKey: 'gallery10', alt: 'মিষ্টি ও বাঙালি ডেজার্ট' },
+        { id: 'gallery-11', imageKey: 'gallery11', alt: 'তাজা মাছের ঝোল' },
+        { id: 'gallery-12', imageKey: 'gallery12', alt: 'মুচমুচে নাস্তা' },
+      ],
+    },
+    testimonials: {
+      title: 'অতিথির কথা',
+      items: [
+        {
+          quote:
+            'অবিস্মরণীয় ডাইনিং অভিজ্ঞতা। স্বাদের ভারসাম্য নিখুঁত, সার্ভিস উষ্ণ, আর পরিবেশ পুরোপুরি বিলাসবহুল।',
+          author: 'রাজেশ এম.',
+        },
+        {
+          quote:
+            'প্রতি কামড়ে নস্টালজিক যাত্রা। এখানে খাঁটি স্বাদ ধরে রেখে পুরো অভিজ্ঞতাকে আরও উন্নত করা হয়েছে।',
+          author: 'স্নেহা বি.',
+        },
+        {
+          quote:
+            'রেস্তোরাঁ ওয়েবসাইট কেমন হওয়া উচিত তার নিখুঁত উদাহরণ — সমৃদ্ধ ছবি, মার্জিত টাইপোগ্রাফি, সাবলীল প্রবাহ।',
+          author: 'অমিত কে.',
+        },
+      ],
+    },
+    faqs: {
+      title: 'প্রায়শই জিজ্ঞাসিত প্রশ্ন',
+      items: [
+        {
+          question: 'এটি কি লাইভ রেস্তোরাঁ ওয়েবসাইট?',
+          answer:
+            'এটি রেস্তোরাঁ মালিকদের জন্য উচ্চমানের শোকেস ডেমো। প্যালেট বাটন দিয়ে থিম, ব্র্যান্ড নাম এবং অ্যানিমেশন অপশন দেখুন।',
+        },
+        {
+          question: 'চেহারা কি কাস্টমাইজ করা যায়?',
+          answer:
+            'হ্যাঁ। ভাসমান কাস্টমাইজার খুলে Traditional Indian, Modern, Vintage, Coastal, Elegant Light ও Neon থিম তাৎক্ষণিক বদলান।',
+        },
+        {
+          question: 'রেস্তোরাঁর জন্য এমন সাইট বানানো হয়?',
+          answer:
+            'এই টেমপ্লেট দেখায় মালিকরা কী আশা করতে পারেন: এইচডি ছবি, সূক্ষ্ম অ্যানিমেশন, মাল্টি-থিম ব্র্যান্ডিং, মেনু, আউটলেট এবং যোগাযোগের ফ্লো।',
+        },
+      ],
+    },
+    contactCta: {
+      title: 'অতিথিদের মুগ্ধ করতে প্রস্তুত?',
+      description:
+        'লাইভে থিম দেখতে ভাসমান প্যালেট বাটন খুলুন। এই যোগাযোগ ব্লক দেখায় আপনার সাইটে অনুসন্ধান ও রিজার্ভেশন কেমন দেখাতে পারে।',
+      form: {
+        namePlaceholder: 'আপনার নাম',
+        emailPlaceholder: 'আপনার ইমেইল',
+        messagePlaceholder: 'আপনার বার্তা',
+        submitLabel: 'বার্তা পাঠান',
+      },
+    },
+  },
+
+  menu: {
+    hero: {
+      eyebrow: 'রান্নার সংগ্রহ',
+      title: 'স্বাদ ও শিল্পের সুরসংগীত',
+      subtitle:
+        'ঐতিহ্যবাহী বাঙালি খাবার ও এইচডি ছবি — ক্যাটাগরি দিয়ে ফিল্টার করুন, চাইলে নিজের মেনু বসান।',
+    },
+    categories: [
+      { id: 'all', label: 'সব' },
+      { id: 'biryani', label: 'বিরিয়ানি' },
+      { id: 'mains', label: 'মূল খাবার' },
+      { id: 'starters', label: 'স্টার্টার ও কাবাব' },
+      { id: 'sides', label: 'সাইড' },
+      { id: 'desserts', label: 'মিষ্টি' },
+      { id: 'combos', label: 'রয়্যাল কম্বো' },
+    ],
+    emptyFilterMessage: 'এই ক্যাটাগরিতে এখনো কোনো খাবার নেই।',
+    fullMenuTitle: 'সম্পূর্ণ মেনু',
+    items: [
+      {
+        id: 'kolkata-mutton-biryani',
+        name: 'কলকাতা মাটন বিরিয়ানি',
+        category: 'biryani',
+        badge: 'শেফের বিশেষ',
+        description: 'ধীরে রান্না করা মাটন, সুগন্ধি বাসমতি ও আইকনিক সোনালি আলু — কলকাতার প্রাণ।',
+        price: '₹ ৪৫০',
+        meta: '১ জন',
+        imageKey: 'muttonBiryani',
+      },
+      {
+        id: 'chicken-biryani',
+        name: 'চিকেন বিরিয়ানি',
+        category: 'biryani',
+        description: 'দই ও জাফরানে ম্যারিনেট করা মুরগি, ভাতের স্তরে ডাম রান্না।',
+        price: '₹ ৩২০',
+        meta: '১ জন',
+        imageKey: 'chickenBiryani',
+      },
+      {
+        id: 'egg-biryani',
+        name: 'ডিম বিরিয়ানি',
+        category: 'biryani',
+        description: 'নরম সিদ্ধ ডিম ও মশলাদার বাসমতি — হালকা কিন্তু তৃপ্তিকর।',
+        price: '₹ ২২০',
+        meta: '১ জন',
+        imageKey: 'eggBiryani',
+      },
+      {
+        id: 'kosha-mangsho',
+        name: 'কষা মাংস',
+        category: 'mains',
+        badge: 'বাঙালি ক্লাসিক',
+        description: 'ঘন পেঁয়াজ-আদা ঝোলে ধীরে কষা মাটন — রবিবারের আরাম।',
+        price: '₹ ৩৮০',
+        meta: '১ জন',
+        imageKey: 'koshaMangsho',
+      },
+      {
+        id: 'chingri-malai-curry',
+        name: 'চিংড়ি মালাইকারি',
+        category: 'mains',
+        badge: 'সিগনেচার',
+        description: 'নারকেলের দুধে সিদ্ধ চিংড়ি — বাঙালির উৎসবের খাবার।',
+        price: '₹ ৪২০',
+        meta: '১ জন',
+        imageKey: 'chingriMalai',
+      },
+      {
+        id: 'shorshe-ilish',
+        name: 'সরষে ইলিশ',
+        category: 'mains',
+        description: 'ঝাঁঝালো সরষে বাটায় ভাপা ইলিশ — বাঙালি রান্নার মুকুট।',
+        price: '₹ ৪৮০',
+        meta: 'মৌসুমি',
+        imageKey: 'shorsheIlish',
+      },
+      {
+        id: 'rui-macher-jhol',
+        name: 'রুই মাছের ঝোল',
+        category: 'mains',
+        description: 'হলুদ-মরিচের হালকা ঝোলে রুই ও আলু — ঘরোয়া স্বাদ, উন্নত উপস্থাপনা।',
+        price: '₹ ২৮০',
+        meta: '১ জন',
+        imageKey: 'fishCurry',
+      },
+      {
+        id: 'aloo-posto',
+        name: 'আলু পোস্তো',
+        category: 'mains',
+        description: 'পোস্ত বাটায় রান্না আলু — মৃদু, বাদামি, একদম বাঙালি।',
+        price: '₹ ১৮০',
+        meta: 'নিরামিষ',
+        imageKey: 'alooPosto',
+      },
+      {
+        id: 'mutton-chaap',
+        name: 'মাটন চাপ',
+        category: 'starters',
+        description: 'পোস্ত-কাজু মশলায় ম্যারিনেট ও ধীরে রোস্ট করা মাটন চাপ।',
+        price: '₹ ৩২০',
+        meta: 'স্টার্টার',
+        imageKey: 'chaap',
+      },
+      {
+        id: 'chicken-chaap',
+        name: 'চিকেন চাপ',
+        category: 'starters',
+        description: 'মখমলি পোস্ত ঝোলে পুরো মুরগির লেগ — বিরিয়ানি বা পরোটার সঙ্গে।',
+        price: '₹ ২৬০',
+        meta: 'স্টার্টার',
+        imageKey: 'chaap',
+      },
+      {
+        id: 'reshmi-kebab',
+        name: 'রেশমি কাবাব',
+        category: 'starters',
+        description: 'ক্রিম-ম্যারিনেটেড মিহি চিকেন স্কিউয়ার, চারকোল গ্রিল।',
+        price: '₹ ২২০',
+        meta: 'স্টার্টার',
+        imageKey: 'kebab',
+      },
+      {
+        id: 'fish-fry',
+        name: 'ভেটকি ফিশ ফ্রাই',
+        category: 'starters',
+        badge: 'জনপ্রিয়',
+        description: 'ক্রাস্পি ভেটকি ফিলে, পাশে কাসুন্দি — কলকাতা ক্লাব ক্লাসিক।',
+        price: '₹ ২৪০',
+        meta: 'স্টার্টার',
+        imageKey: 'fishFry',
+      },
+      {
+        id: 'beguni',
+        name: 'বেগুনি',
+        category: 'starters',
+        description: 'হালকা বেসনের ব্যাটারে মুচমুচে বেগুন ভাজা — বর্ষার স্বাদ।',
+        price: '₹ ৯০',
+        meta: 'নাস্তা',
+        imageKey: 'beguni',
+      },
+      {
+        id: 'luchi-alur-dom',
+        name: 'লুচি আলুর দম',
+        category: 'sides',
+        description: 'ঘিয়ে ফোলা লুচি ও ঝাল আলুর দম — যেকোনো সময়ের সকালের রাজা।',
+        price: '₹ ১৪০',
+        meta: 'সাইড',
+        imageKey: 'luchi',
+      },
+      {
+        id: 'bhaja-dal',
+        name: 'তড়কা ডাল',
+        category: 'sides',
+        description: 'ঘি, জিরা ও শুকনো লঙ্কায় তড়কা হলুদ ডাল — সরল ও আত্মিক।',
+        price: '₹ ১২০',
+        meta: 'সাইড',
+        imageKey: 'dal',
+      },
+      {
+        id: 'mishti-doi',
+        name: 'মিষ্টি দই',
+        category: 'desserts',
+        badge: 'অবশ্যই চেষ্টা করুন',
+        description: 'মাটিতে ঠান্ডা করা ক্যারামেল-মিষ্টি সেট দই — খাঁটি নস্টালজিয়া।',
+        price: '₹ ৮০',
+        meta: 'মিষ্টি',
+        imageKey: 'mishtiDoi',
+      },
+      {
+        id: 'rosogolla',
+        name: 'রসগোল্লা',
+        category: 'desserts',
+        description: 'হালকা সিরায় নরম ছানার বল — বাংলার উপহার বিশ্বকে।',
+        price: '₹ ৬০',
+        meta: 'মিষ্টি',
+        imageKey: 'rosogolla',
+      },
+      {
+        id: 'payesh',
+        name: 'ক্ষীর পায়েস',
+        category: 'desserts',
+        description: 'এলাচ-তেজপাতায় ধীরে সিদ্ধ চালের পায়েস, ঘন দুধে।',
+        price: '₹ ৯০',
+        meta: 'মিষ্টি',
+        imageKey: 'payesh',
+      },
+      {
+        id: 'royal-feast',
+        name: 'রয়্যাল বাঙালি ফিস্ট',
+        category: 'combos',
+        badge: '২ জনের জন্য',
+        description: 'বিরিয়ানি, চাপ, রায়তা ও মিষ্টি — দুজনের সম্পূর্ণ রাজকীয় প্ল্যাটার।',
+        price: '₹ ৮৯৯ থেকে',
+        meta: 'কম্বো',
+        imageKey: 'feast',
+      },
+      {
+        id: 'family-thali',
+        name: 'বাঙালি ফ্যামিলি থালি',
+        category: 'combos',
+        description: 'ভাত, ডাল, সবজি, মাছ বা মাংস, ভাজা ও মিষ্টি — পূর্ণ ঘরোয়া খাবার।',
+        price: '₹ ৩৫০',
+        meta: 'থালি',
+        imageKey: 'thali',
+      },
+    ],
+    featured: {
+      id: 'kolkata-mutton-biryani',
+      name: 'কলকাতা মাটন বিরিয়ানি',
+      badge: 'বেস্ট সেলার',
+      description:
+        'আমাদের শ্রেষ্ঠ সৃষ্টি। নরম মাটন, লম্বা দানার বাসমতি ও স্বাক্ষর আলু — তামার হাঁড়িতে ডাম রান্না।',
+      price: '₹ ৪৫০',
+      originalPrice: '₹ ৫২০',
+      imageKey: 'muttonBiryani',
+    },
+    classics: {
+      title: 'ক্লাসিকস',
+      items: [
+        {
+          id: 'classic-chicken-biryani',
+          name: 'চিকেন বিরিয়ানি',
+          description: 'সুগন্ধি ভাত, নরম মুরগি ও আইকনিক সোনালি আলু।',
+          price: '₹ ৩২০',
+          span: 'wide-left',
+          imageKey: 'chickenBiryani',
+        },
+        {
+          id: 'classic-mutton-chaap',
+          name: 'মাটন চাপ',
+          price: '₹ ৩২০',
+          span: 'small',
+          imageKey: 'chaap',
+        },
+        {
+          id: 'classic-reshmi',
+          name: 'রেশমি কাবাব',
+          price: '₹ ২২০',
+          span: 'small',
+          imageKey: 'kebab',
+        },
+        {
+          id: 'classic-kosha',
+          name: 'কষা মাংস',
+          description: 'ঘন ক্যারামেলাইজড ঝোলে ধীরে কষা মাটন।',
+          price: '₹ ৩৮০',
+          span: 'wide-right',
+          imageKey: 'koshaMangsho',
+        },
+      ],
+    },
+    specials: [
+      {
+        id: 'special-feast',
+        name: 'রয়্যাল বাঙালি ফিস্ট',
+        badge: '২ জনের জন্য',
+        description: 'বিরিয়ানি, চাপ, রায়তা ও মিষ্টি — উদযাপনের প্ল্যাটার।',
+        price: '₹ ৮৯৯ থেকে',
+        meta: 'কম্বো',
+        imageKey: 'feast',
+      },
+      {
+        id: 'special-payesh',
+        name: 'ক্ষীর পায়েস',
+        badge: 'মিষ্টি সমাপ্তি',
+        description: 'এলাচ-সুগন্ধি চালের পায়েস, ঘন দুধ ও বাদাম দিয়ে।',
+        price: '₹ ৯০',
+        meta: 'মিষ্টি',
+        imageKey: 'payesh',
+      },
+    ],
+  },
+
+  outlets: {
+    hero: {
+      eyebrow: 'আমাদের দেখুন',
+      title: 'আমাদের লোকেশন',
+      subtitle: 'এইচডি ইন্টেরিয়রসহ মাল্টি-আউটলেট লেআউট — আপনার ঠিকানা ও ম্যাপের জন্য প্রস্তুত।',
+    },
+    locations: [
+      {
+        id: 'flagship',
+        name: 'ফ্ল্যাগশিপ ডাইনিং রুম',
+        shortName: 'ফ্ল্যাগশিপ (হেরিটেজ লেন)',
+        label: 'ফ্ল্যাগশিপ',
+        address: '১২/এ, হেরিটেজ লেন, সিটি সেন্টার - ৭০০০১৯',
+        compactAddress: '৬, হেরিটেজ লেন, কালচারাল স্কয়ারের কাছে, সিটি সেন্টার - ৭০০০১৯',
+        hours: 'সকাল ১১:৩০ - রাত ১১:০০',
+        phone: '+৯১ ৯৮৭৬৫ ৪৩২১০',
+        tel: '+919876543210',
+        imageKey: 'outlet1',
+      },
+      {
+        id: 'business-district',
+        name: 'বিজনেস ডিস্ট্রিক্ট',
+        shortName: 'বিজনেস ডিস্ট্রিক্ট',
+        address: 'ইনফিনিটি টাওয়ার, গ্রাউন্ড ফ্লোর, সেক্টর V, টেক পার্ক - ৭০০০৯১',
+        compactAddress: '১১/১৬ ইপি ব্লক, গ্রাউন্ড ফ্লোর, টেক পার্ক - ৭০০০৯১',
+        hours: 'দুপুর ১২:০০ - রাত ১১:৩০',
+        phone: '+৯১ ৯৮৭৬৫ ৪৩২১১',
+        tel: '+919876543211',
+        imageKey: 'outlet2',
+      },
+      {
+        id: 'waterfront',
+        name: 'ওয়াটারফ্রন্ট টেরেস',
+        shortName: 'ওয়াটারফ্রন্ট টেরেস',
+        address: 'ইকোস্যুইট বিজনেস পার্ক, অ্যাকশন এরিয়া II, নিউ টাউন - ৭০০১৫৬',
+        compactAddress: '১ম তলা, ইকোস্যুইট বিজনেস টাওয়ার, অ্যাকশন এরিয়া IID - ৭০০১৫৭',
+        hours: 'সকাল ১১:৩০ - রাত ১১:০০',
+        phone: '+৯১ ৯৮৭৬৫ ৪৩২১২',
+        tel: '+919876543212',
+        imageKey: 'outlet3',
+      },
+    ],
+  },
+
+  contact: {
+    hero: {
+      eyebrow: 'যোগাযোগ করুন',
+      title: 'আমাদের সাথে যোগাযোগ',
+      subtitle:
+        '{{brand}} অভিজ্ঞতা নিতে যোগাযোগ করুন — রেস্তোরাঁ অনুসন্ধান, ক্যাটারিং ও ফ্র্যাঞ্চাইজি ফর্ম কেমন প্রিমিয়াম দেখাতে পারে তার শোকেস।',
+    },
+    office: {
+      title: 'কর্পোরেট অফিস',
+      lines: ['হেরিটেজ এস্টেট,', 'সিটি সেন্টার', 'ভারত'],
+    },
+    phone: {
+      title: 'ফোন',
+      display: '৯৯০৩৯ ৭৫৬১৪',
+      tel: '9903975614',
+    },
+    email: {
+      title: 'ইমেইল',
+    },
+    form: {
+      title: 'অনুসন্ধান পাঠান',
+      fields: {
+        name: { label: 'পূর্ণ নাম', placeholder: 'আপনার নাম' },
+        phone: { label: 'ফোন নম্বর', placeholder: 'আপনার ফোন' },
+        email: { label: 'ইমেইল ঠিকানা', placeholder: 'your@email.com' },
+        subject: {
+          label: 'বিষয়',
+          options: [
+            'সাধারণ অনুসন্ধান',
+            'বাল্ক অর্ডার / ক্যাটারিং',
+            'মতামত',
+            'ফ্র্যাঞ্চাইজি সুযোগ',
+          ],
+        },
+        message: { label: 'আপনার বার্তা', placeholder: 'আমরা কীভাবে সাহায্য করতে পারি?' },
+      },
+      submitLabel: 'বার্তা পাঠান',
+    },
+  },
+
+  showcase: {
+    panelEyebrow: 'শোকেস ডেমো',
+    panelTitle: 'চেহারা সাজান',
+    footerNote: 'শুধু ডেমো — রেস্তোরাঁ মালিকদের জন্য লাইভে থিম দেখুন।',
+    themeStyle: 'থিম স্টাইল',
+    brandPreview: 'ব্র্যান্ড প্রিভিউ',
+    restaurantName: 'রেস্তোরাঁর নাম',
+    taglineLabel: 'ট্যাগলাইন',
+    motion: 'মোশন',
+    subtleAnimations: 'সূক্ষ্ম অ্যানিমেশন',
+    resetDefaults: 'ডিফল্টে ফিরুন',
+    language: 'ভাষা',
+    languageEn: 'English',
+    languageBn: 'বাংলা',
+    customizeTheme: 'থিম সাজান',
+    closeCustomizer: 'কাস্টমাইজার বন্ধ করুন',
+    openCustomizer: 'শোকেস কাস্টমাইজার খুলুন',
+  },
+
+  ui: {
+    contactUs: 'যোগাযোগ করুন',
+    customizeTheme: 'থিম সাজান',
+    getDirections: 'দিকনির্দেশ',
+    directions: 'দিকনির্দেশ',
+    callNow: 'এখনই কল',
+    scroll: 'স্ক্রল',
+    openNav: 'নেভিগেশন খুলুন',
+    closeNav: 'নেভিগেশন বন্ধ করুন',
+    mobileNav: 'মোবাইল নেভিগেশন',
+    closeLightbox: 'গ্যালারি বন্ধ করুন',
+    previousImage: 'আগের ছবি',
+    nextImage: 'পরের ছবি',
+    openGalleryImage: 'ফুল স্ক্রিন দেখুন',
+    imageOf: '/',
+  },
+}
+
+export default bn

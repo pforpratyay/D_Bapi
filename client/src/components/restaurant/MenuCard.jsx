@@ -4,7 +4,7 @@ import FoodImage from '../ui/FoodImage'
 const variants = {
   light: {
     article:
-      'bg-[#f8f6f2] text-[#111111] shadow-[0_18px_36px_rgba(0,0,0,0.42)] hover:scale-[1.02]',
+      'bg-[#f8f6f2] text-[#111111] shadow-[0_18px_36px_rgba(0,0,0,0.42)] card-glow-hover hover:scale-[1.02]',
     title: 'text-[#111111]',
     description: 'text-[#444444]',
     divider: 'border-outline/20',
@@ -13,7 +13,7 @@ const variants = {
   },
   dark: {
     article:
-      'border border-primary/20 bg-surface-container/60 text-on-surface shadow-[0_24px_48px_rgba(0,0,0,0.4)] backdrop-blur-2xl hover:scale-[1.02]',
+      'border border-primary/20 bg-surface-container/60 text-on-surface shadow-[0_24px_48px_rgba(0,0,0,0.4)] backdrop-blur-2xl card-glow-hover hover:scale-[1.02]',
     title: 'text-on-surface',
     description: 'text-on-surface-variant',
     divider: 'border-outline-variant/50',
@@ -32,7 +32,7 @@ const MenuCard = ({ item, variant = 'light' }) => {
         styles.article,
       ].join(' ')}
     >
-      <div className="relative h-64 overflow-hidden">
+      <div className="relative h-48 overflow-hidden sm:h-56 md:h-64">
         <FoodImage
           alt={item.name}
           className="h-full rounded-none"
@@ -40,32 +40,38 @@ const MenuCard = ({ item, variant = 'light' }) => {
           src={item.image}
         />
         {item.badge ? (
-          <Badge className="absolute right-4 top-4 border-secondary-container bg-secondary-container text-on-secondary-container">
+          <Badge className="absolute right-3 top-3 border-secondary-container bg-secondary-container text-on-secondary-container sm:right-4 sm:top-4">
             {item.badge}
           </Badge>
         ) : null}
       </div>
-      <div className="flex flex-1 flex-col p-6">
-        <h3 className={['font-display text-2xl font-semibold leading-tight', styles.title].join(' ')}>
+      <div className="flex flex-1 flex-col p-4 sm:p-6">
+        <h3
+          className={[
+            'font-display text-xl font-semibold leading-tight sm:text-2xl',
+            styles.title,
+          ].join(' ')}
+        >
           {item.name}
         </h3>
-        <p className={['mt-3 flex-1 text-sm leading-6', styles.description].join(' ')}>
+        <p className={['mt-2 flex-1 text-sm leading-6 sm:mt-3', styles.description].join(' ')}>
           {item.description}
         </p>
         <div
-          className={['mt-5 flex items-center justify-between border-t pt-4', styles.divider].join(
-            ' ',
-          )}
+          className={[
+            'mt-4 flex flex-wrap items-center justify-between gap-2 border-t pt-3 sm:mt-5 sm:pt-4',
+            styles.divider,
+          ].join(' ')}
         >
           <span
             className={[
-              'font-label text-xs font-semibold uppercase tracking-wider',
+              'font-label text-[10px] font-semibold uppercase tracking-wider sm:text-xs',
               styles.meta,
             ].join(' ')}
           >
             {item.meta}
           </span>
-          <span className={['font-display text-2xl font-semibold', styles.price].join(' ')}>
+          <span className={['font-display text-xl font-semibold sm:text-2xl', styles.price].join(' ')}>
             {item.price}
           </span>
         </div>
