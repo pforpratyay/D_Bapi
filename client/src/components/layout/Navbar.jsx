@@ -19,7 +19,7 @@ const Navbar = () => {
           className="font-display text-2xl font-bold tracking-tight text-primary md:text-3xl"
           to="/"
         >
-          D Bapi Biriyani
+          ABC Biriyani
         </NavLink>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-7 md:flex">

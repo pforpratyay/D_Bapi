@@ -73,7 +73,7 @@ const Contact = () => {
             </ContactInfoCard>
 
             <FoodImage
-              alt="D Bapi's Biriyani"
+              alt="ABC's Biriyani"
               className="h-64"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuBD3BszwEfCs0quDhVwUaL4w30ksvlHZqJq_-P6V-5pY_LVR3838h1TR1R9jn3K-8vUikejqA7RsXG-einkTzqXJCQpE_ahBWOJF3z8R5JPCuV_ymdevgYdNjfTJQkB8MCfoRoG4ttTODHV07sGoinWavAXKyRm-5aT_YSOV6VYENizcWs_Y7j_5L5CiB_qnqMaJbC74xdbLdw-H86LqTsInB0Z20FtxYvklyv2BZizuzzJ1k4oEdlr2C5SeDtmNg9D9dM"
             />

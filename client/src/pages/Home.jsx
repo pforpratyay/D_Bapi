@@ -47,7 +47,7 @@ const testimonials = [
   },
   {
     quote:
-      "A nostalgic journey with every bite. D Bapi's has preserved the authentic flavor of Kolkata Biriyani for decades.",
+      "A nostalgic journey with every bite. ABC's has preserved the authentic flavor of Kolkata Biriyani for decades.",
     author: 'Sneha B.',
   },
   {
@@ -164,7 +164,7 @@ const Home = () => {
               A Legacy of Spices & Royal Hospitality
             </h2>
             <p className="mt-6 text-sm leading-7 text-on-surface-variant md:text-base">
-              For over two decades, D Bapi has been the custodian of an ancestral biryani
+              For over two decades, ABC has been the custodian of an ancestral biryani
               recipe, whispered down through generations. We don&apos;t just cook; we craft
               experiences that transport you to the grand dining halls of old Bengal. Every grain of
               rice tells a story of meticulous preparation and uncompromising quality.
@@ -221,7 +221,7 @@ const Home = () => {
 
       <section className="bg-surface-container px-page py-section-mobile md:py-section-desktop">
         <div className="mx-auto max-w-container">
-          <SectionTitle>The D Bapi Promise</SectionTitle>
+          <SectionTitle>The ABC Promise</SectionTitle>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {promiseItems.map((item) => (
               <FeatureCard {...item} key={item.title} />
