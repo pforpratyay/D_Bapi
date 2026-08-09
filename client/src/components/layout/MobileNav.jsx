@@ -29,6 +29,7 @@ const MobileNav = () => {
     return () => mq.removeEventListener('change', onChange)
   }, [])
 
+  
   useEffect(() => {
     if (!isOpen) return undefined
 
